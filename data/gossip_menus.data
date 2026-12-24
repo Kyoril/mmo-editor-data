@@ -315,3 +315,483 @@ Look behind the thing you want to stab. There is usually a second one. And when 
 Regardez derrière ce que vous voulez poignarder. Il y en a souvent un second. Et quand ça tourne mal, courez tôt. Ceux qui courent tard nourrissent les loups.���Выбирайте миг, $N. Бой, начатый из тени, наполовину выигран, а бой, который нашёл вас сам, наполовину проигран.
 
 Смотрите, кто стоит за тем, кого хотите заколоть. Обычно там есть второй. А если всё пошло не так, бегите сразу. Кто бежит поздно, кормит волков.
+�PIlsa Corvain - Class Gossip�Stand upwind of me, $N. Burnt bone gets into everything.
+
+The towns teach you to cast. This camp teaches you to cast with cold hands, no sleep and something climbing out of the ground behind you. Ready? *�Teach me what works out here.(�($Lehrt mich, was hier draußen wirkt.�!Teach me what works out here.�#Apprenez-moi ce qui marche ici.�KGНаучите меня тому, что действует здесь.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�"Any advice for a mage on the road? S�3/Habt Ihr einen Rat für Magier auf der Straße?�&"Any advice for a mage on the road?�&"Un conseil pour un mage en route ?�;7Что посоветуете магу в дороге?*�"What keeps you at the Barrowfront? R�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?0���Stellt Euch auf die windabgewandte Seite, $N. Verbrannter Knochen setzt sich überall fest.
+
+In den Städten lernt Ihr zu zaubern. In diesem Lager lernt Ihr zu zaubern, wenn die Hände kalt sind, der Schlaf fehlt und hinter Euch etwas aus der Erde steigt. Bereit?���Stand upwind of me, $N. Burnt bone gets into everything.
+
+The towns teach you to cast. This camp teaches you to cast with cold hands, no sleep and something climbing out of the ground behind you. Ready?���Mettez-vous dos au vent, $N. L'os brûlé s'incruste partout.
+
+Les villes vous apprennent à lancer un sort. Ce camp vous apprend à le lancer les mains gelées, sans sommeil, avec quelque chose qui sort de terre derrière vous. On commence ?���Встаньте с наветренной стороны, $N. Жжёная кость въедается во всё.
+
+В городах учат колдовать. Здесь учат колдовать с замёрзшими руками, без сна и когда за спиной кто-то лезет из земли. Готовы?
+�Q#Ilsa Corvain - Other Classes Gossip�No spark in you, $N. Good. One less person to set the tents on fire.
+
+Veteran Dray takes sword arms, Chaplain Merek takes the devout, Aldery takes anyone who can walk without snapping a twig. They stand right beside me. It is a short row. *�"What keeps you at the Barrowfront? R�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?���Kein Funke in Euch, $N. Gut. Einer weniger, der die Zelte anzündet.
+
+Veteran Dray nimmt Schwertarme, Feldkaplanin Merek die Frommen und Aldery jeden, der gehen kann, ohne einen Zweig zu knicken. Sie stehen gleich neben mir. Die Reihe ist kurz.���No spark in you, $N. Good. One less person to set the tents on fire.
+
+Veteran Dray takes sword arms, Chaplain Merek takes the devout, Aldery takes anyone who can walk without snapping a twig. They stand right beside me. It is a short row.���Pas une étincelle en vous, $N. Tant mieux. Une personne de moins pour mettre le feu aux tentes.
+
+Le vétéran Dray prend les bretteurs, la chapelaine Merek les dévots, et Aldery quiconque sait marcher sans casser une brindille. Ils sont juste à côté de moi. La rangée est courte.���В вас нет искры, $N. И хорошо. Одним меньше из тех, кто поджигает палатки.
+
+Ветеран Дрей берёт мечников, капеллан Мерек — набожных, а Олдери — всякого, кто умеет ходить, не ломая веток. Они стоят рядом со мной. Ряд у нас короткий.
+�R"Ilsa Corvain - Why the Barrowfront�Osric wrote for soldiers and for priests. He forgot that a skeleton does not bleed and does not repent.
+
+It does crack, though. Frost first, then fire, and it splits like a wet stone in a campfire. I proved that on the first night. Since then he has stopped asking when I am leaving.  *�I have another question. P(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Osric hat um Soldaten und um Priester gebeten. Er hat vergessen, dass ein Skelett weder blutet noch bereut.
+
+Aber es springt. Erst Frost, dann Feuer, und es platzt wie ein nasser Stein im Lagerfeuer. Das habe ich in der ersten Nacht bewiesen. Seitdem fragt er nicht mehr, wann ich abreise.���Osric wrote for soldiers and for priests. He forgot that a skeleton does not bleed and does not repent.
+
+It does crack, though. Frost first, then fire, and it splits like a wet stone in a campfire. I proved that on the first night. Since then he has stopped asking when I am leaving.���Osric avait demandé des soldats et des prêtres. Il avait oublié qu'un squelette ne saigne pas et ne se repent pas.
+
+En revanche, il se fend. Le givre d'abord, puis le feu, et il éclate comme une pierre mouillée dans un feu de camp. Je l'ai prouvé dès la première nuit. Depuis, il ne demande plus quand je repars.���Осрик просил прислать солдат и жрецов. Он забыл, что скелет не истекает кровью и не кается.
+
+Зато он трескается. Сначала лёд, потом огонь — и он лопается, как мокрый камень в костре. Я доказала это в первую же ночь. С тех пор он не спрашивает, когда я уеду.
+�SIlsa Corvain - Advice�Never fight a ring of gravespeakers from inside the ring. Pick the one at the edge and let the rest keep singing.
+
+Slow whatever is coming at you, step back, and only then burn it. And drink something before you walk in there. Nobody has ever thanked me for that advice, but they do come back to complain.  *�I have another question. P�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Kämpft nie gegen einen Kreis von Grabrednern, wenn Ihr mitten darin steht. Nehmt den am Rand und lasst die anderen weitersingen.
+
+Verlangsamt, was auf Euch zukommt, geht zurück, und dann erst verbrennt es. Und trinkt etwas, bevor Ihr hineingeht. Für diesen Rat hat mir noch niemand gedankt, aber immerhin kommen alle zurück, um sich zu beschweren.���Never fight a ring of gravespeakers from inside the ring. Pick the one at the edge and let the rest keep singing.
+
+Slow whatever is coming at you, step back, and only then burn it. And drink something before you walk in there. Nobody has ever thanked me for that advice, but they do come back to complain.���N'affrontez jamais un cercle de parle-tombes depuis l'intérieur. Prenez celui du bord et laissez les autres chanter.
+
+Ralentissez ce qui vient vers vous, reculez, et seulement ensuite brûlez-le. Et buvez quelque chose avant d'y aller. Personne ne m'a jamais remerciée de ce conseil, mais au moins, on revient s'en plaindre.���Никогда не бейтесь с кругом глашатаев могил изнутри. Выберите крайнего, а остальные пусть поют.
+
+Замедлите того, кто идёт на вас, отступите и только потом жгите. И выпейте чего-нибудь, прежде чем идти туда. За этот совет меня ещё никто не благодарил, но все хотя бы возвращаются пожаловаться.
+�THargen Dray - Class Gossip�You are leaning on the wrong leg, $N. I know, because I have leaned on it for thirty years and look at the knee.
+
+I have no speeches. I have a hammer, a bad back and everything I did wrong so that you do not have to. Shall we? *�&Show me what you learned the hard way.(�*&Zeigt mir, was Ihr teuer gelernt habt.�*&Show me what you learned the hard way.�73Montrez-moi ce que vous avez appris à vos dépens.�@<Покажите, чему вас научила жизнь.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�%Any advice for a warrior on the road? W�40Habt Ihr einen Rat für Krieger auf der Straße?�)%Any advice for a warrior on the road?�*&Un conseil pour un guerrier en route ?�=9Что посоветуете воину в дороге?*�"What keeps you at the Barrowfront? V�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?0���Ihr stützt Euch auf das falsche Bein, $N. Das weiß ich, weil ich mich dreißig Jahre darauf gestützt habe, und seht Euch das Knie an.
+
+Reden halte ich keine. Ich habe einen Hammer, einen kaputten Rücken und alles, was ich falsch gemacht habe, damit Ihr es nicht müsst. Fangen wir an?���You are leaning on the wrong leg, $N. I know, because I have leaned on it for thirty years and look at the knee.
+
+I have no speeches. I have a hammer, a bad back and everything I did wrong so that you do not have to. Shall we?���Vous vous appuyez sur la mauvaise jambe, $N. Je le sais, je m'y suis appuyé trente ans, et regardez ce genou.
+
+Je ne fais pas de discours. J'ai un marteau, le dos en miettes et toutes les erreurs que j'ai commises pour vous les épargner. On s'y met ?���Вы опираетесь не на ту ногу, $N. Знаю, потому что сам опирался на неё тридцать лет, и полюбуйтесь на это колено.
+
+Речей не будет. Есть молот, больная спина и все мои ошибки, чтобы вам их не повторять. Начнём?
+�U"Hargen Dray - Other Classes Gossip�I can teach you to sharpen a blade, $N. The rest of what I know would only get you hurt.
+
+Corvain burns things. Merek mends them. Aldery finds them, and usually before they find him. The quiet one in the hood keeps to herself, and I leave it at that. *�"What keeps you at the Barrowfront? V�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?���Ich kann Euch beibringen, eine Klinge zu schärfen, $N. Alles andere, was ich weiß, brächte Euch nur Schrammen ein.
+
+Corvain verbrennt Dinge. Merek flickt sie. Aldery findet sie, und meistens, bevor sie ihn finden. Die Stille mit der Kapuze bleibt für sich, und dabei belasse ich es.���I can teach you to sharpen a blade, $N. The rest of what I know would only get you hurt.
+
+Corvain burns things. Merek mends them. Aldery finds them, and usually before they find him. The quiet one in the hood keeps to herself, and I leave it at that.���Je peux vous apprendre à affûter une lame, $N. Le reste de ce que je sais ne vous vaudrait que des bosses.
+
+Corvain brûle les choses. Merek les répare. Aldery les trouve, en général avant qu'elles ne le trouvent. La silencieuse à capuche reste dans son coin, et je n'en demande pas plus.���Я могу научить вас точить клинок, $N. Всё прочее, что я знаю, принесёт вам одни синяки.
+
+Корвейн всё сжигает. Мерек всё латает. Олдери всё находит, и обычно раньше, чем найдут его. Тихая в капюшоне держится особняком, и я в это не лезу.
+�V!Hargen Dray - Why the Barrowfront�I was on my way home. Truly. Discharge papers in the pocket, a cart, a mule.
+
+The road went past this camp, and the camp had nine recruits who held their shields like serving trays. I thought I would stay a week. The mule has got fat since then.  *�I have another question. T(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Ich war auf dem Heimweg. Ehrlich. Entlassungspapiere in der Tasche, ein Karren, ein Maultier.
+
+Die Straße führte an diesem Lager vorbei, und im Lager standen neun Rekruten, die ihre Schilde wie Serviertabletts hielten. Ich dachte, ich bleibe eine Woche. Das Maultier ist seitdem fett geworden.���I was on my way home. Truly. Discharge papers in the pocket, a cart, a mule.
+
+The road went past this camp, and the camp had nine recruits who held their shields like serving trays. I thought I would stay a week. The mule has got fat since then.���Je rentrais chez moi. Vraiment. Les papiers de démobilisation en poche, une charrette, une mule.
+
+La route passait devant ce camp, et il y avait là neuf recrues qui tenaient leur bouclier comme un plateau de service. Je pensais rester une semaine. Depuis, la mule a engraissé.���Я ехал домой. Честно. Бумаги об отставке в кармане, телега, мул.
+
+Дорога шла мимо этого лагеря, а в лагере было девять новобранцев, державших щиты как подносы. Я думал остаться на неделю. Мул с тех пор растолстел.
+�WHargen Dray - Advice�Bones do not get tired, so do not try to outlast them. Hit hard, hit first, and make sure the pile stays a pile.
+
+Walk to the smith while your armor still has holes you can count. And when a friend says 'I am fine', look at them, do not listen.  *�I have another question. T�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Knochen werden nicht müde, also versucht nicht, länger durchzuhalten als sie. Schlagt hart, schlagt zuerst, und sorgt dafür, dass der Haufen ein Haufen bleibt.
+
+Geht zum Schmied, solange man die Löcher in Eurer Rüstung noch zählen kann. Und wenn ein Freund sagt: 'Mir geht es gut', dann seht hin, statt zuzuhören.���Bones do not get tired, so do not try to outlast them. Hit hard, hit first, and make sure the pile stays a pile.
+
+Walk to the smith while your armor still has holes you can count. And when a friend says 'I am fine', look at them, do not listen.���Les os ne se fatiguent pas, alors n'essayez pas de les avoir à l'usure. Frappez fort, frappez le premier coup, et veillez à ce que le tas reste un tas.
+
+Allez voir le forgeron tant qu'on peut encore compter les trous de votre armure. Et quand un ami dit « je vais bien », regardez-le, ne l'écoutez pas.���Кости не устают, так что не пытайтесь взять их измором. Бейте сильно, бейте первыми и следите, чтобы груда осталась грудой.
+
+Идите к кузнецу, пока дыры в доспехе ещё можно сосчитать. А если друг говорит «я в порядке», смотрите на него, а не слушайте.
+�XRosalind Merek - Class Gossip�Mind the spade, $N. I had three funerals this morning, and two of them were for the same man.
+
+The Light asks more of us here than it does behind a wall. It asks for patience, too. Sit with me. What would you learn? *�$Teach me how the Light holds a line.(�)%Lehrt mich, wie das Licht standhält.�($Teach me how the Light holds a line.�/+Apprenez-moi comment la Lumière tient bon.�IEНаучите меня, как Свет держит оборону.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�$Any advice for a cleric on the road? [�51Habt Ihr einen Rat für Kleriker auf der Straße?�($Any advice for a cleric on the road?�'#Un conseil pour un clerc en route ?�A=Что посоветуете клирику в дороге?*�"What keeps you at the Barrowfront? Z�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?0���Achtet auf den Spaten, $N. Ich hatte heute früh drei Begräbnisse, und zwei davon galten demselben Mann.
+
+Das Licht verlangt hier mehr von uns als hinter einer Mauer. Auch Geduld. Setzt Euch zu mir. Was möchtet Ihr lernen?���Mind the spade, $N. I had three funerals this morning, and two of them were for the same man.
+
+The Light asks more of us here than it does behind a wall. It asks for patience, too. Sit with me. What would you learn?���Attention à la pelle, $N. J'ai eu trois enterrements ce matin, dont deux pour le même homme.
+
+La Lumière nous demande davantage ici que derrière un rempart. De la patience, aussi. Asseyez-vous près de moi. Que voulez-vous apprendre ?���Осторожно, лопата, $N. Сегодня утром у меня было трое похорон, причём двое — одного и того же человека.
+
+Здесь Свет требует от нас больше, чем за крепкой стеной. И терпения тоже. Садитесь рядом. Чему хотите научиться?
+�Y%Rosalind Merek - Other Classes Gossip�You do not serve the Light, $N, and I will not push it on you. It is patient. Longer than you or I will be.
+
+If you want to learn a trade of war, ask along the row: Corvain, Dray or Aldery. If you want soup, ask me. *�"What keeps you at the Barrowfront? Z�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?���Ihr steht nicht im Dienst des Lichts, $N, und ich dränge es Euch nicht auf. Es hat Geduld. Mehr als Ihr und ich zusammen.
+
+Wollt Ihr ein Kriegshandwerk lernen, dann fragt in der Reihe nach: Corvain, Dray oder Aldery. Wollt Ihr Suppe, dann fragt mich.���You do not serve the Light, $N, and I will not push it on you. It is patient. Longer than you or I will be.
+
+If you want to learn a trade of war, ask along the row: Corvain, Dray or Aldery. If you want soup, ask me.���Vous ne servez pas la Lumière, $N, et je ne vous l'imposerai pas. Elle est patiente. Bien plus que vous et moi.
+
+Si vous voulez apprendre un métier de guerre, demandez dans la rangée : Corvain, Dray ou Aldery. Si vous voulez de la soupe, demandez-moi.���Вы не служите Свету, $N, и навязывать его я не стану. Он терпелив. Терпеливее нас с вами.
+
+Если хотите учиться ратному делу, спросите в нашем ряду: Корвейн, Дрея или Олдери. Если хотите супа — спросите меня.
+�Z$Rosalind Merek - Why the Barrowfront�The workers out there dug the causeways a hundred years ago. Somebody wrote their names on a wage list, and I have a copy.
+
+Whenever one of them is laid down for good, I cross out a name and say it aloud. It is a long list. I would like to reach the end of it before my voice gives out.  *�I have another question. X(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Die Arbeiter dort draußen haben vor hundert Jahren die Dämme gebaut. Jemand hat ihre Namen in eine Lohnliste geschrieben, und ich besitze eine Abschrift.
+
+Immer wenn einer von ihnen endgültig zur Ruhe kommt, streiche ich einen Namen durch und spreche ihn laut aus. Es ist eine lange Liste. Ich möchte ans Ende kommen, bevor mir die Stimme versagt.���The workers out there dug the causeways a hundred years ago. Somebody wrote their names on a wage list, and I have a copy.
+
+Whenever one of them is laid down for good, I cross out a name and say it aloud. It is a long list. I would like to reach the end of it before my voice gives out.���Les ouvriers qui errent là-bas ont bâti les chaussées il y a cent ans. Quelqu'un a noté leurs noms sur un registre de paie, et j'en ai une copie.
+
+Chaque fois que l'un d'eux repose pour de bon, je barre un nom et je le dis à voix haute. La liste est longue. J'aimerais en voir la fin avant que ma voix ne me lâche.���Работники, что бродят там, сто лет назад строили гати. Кто-то внёс их имена в расчётную книгу, и у меня есть список.
+
+Когда кто-то из них упокоится навсегда, я вычёркиваю имя и произношу его вслух. Список длинный. Хотелось бы дойти до конца, пока не пропал голос.
+�[Rosalind Merek - Advice�Heal early, $N, not heroically. A small prayer in time does more than a great one over a body.
+
+Keep some strength back for the walk home. And do not hate what you put to rest out there. It did not choose to get up.  *�I have another question. X�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Heilt früh, $N, nicht heldenhaft. Ein kleines Gebet zur rechten Zeit bewirkt mehr als ein großes über einem Leichnam.
+
+Spart Euch etwas Kraft für den Heimweg auf. Und hasst nicht, was Ihr dort draußen zur Ruhe legt. Es hat sich nicht ausgesucht, wieder aufzustehen.���Heal early, $N, not heroically. A small prayer in time does more than a great one over a body.
+
+Keep some strength back for the walk home. And do not hate what you put to rest out there. It did not choose to get up.���Soignez tôt, $N, pas héroïquement. Une petite prière à temps vaut mieux qu'une grande au-dessus d'un corps.
+
+Gardez des forces pour le retour. Et ne haïssez pas ceux que vous rendez au repos là-bas. Ils n'ont pas choisi de se relever.���Лечите рано, $N, а не геройски. Малая молитва вовремя полезнее великой над телом.
+
+Оставьте силы на обратный путь. И не питайте ненависти к тем, кого упокоите там. Они не выбирали, вставать им или нет.
+�\Nerith Vael - Class Gossip�Do not look up, $N. Bow your head, as if I were praying with you. Good. To the camp I am the mourner, and nobody questions a mourner.
+
+The gravespeakers drag the dead back by force. What we take is only what the dying have already let go. Learn the difference well. It is all that separates us. *�Mourn with me, and teach me.(�"Klagt mit mir, und lehrt mich.� Mourn with me, and teach me.�'#Pleurez avec moi, et enseignez-moi.�:6Скорбите со мной и учите меня.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*� How do I keep my studies hidden? _�*&Wie halte ich meine Studien verborgen?�$ How do I keep my studies hidden?�*&Comment garder mes études secrètes ?�;7Как мне скрывать свои занятия?*�"What keeps you at the Barrowfront? ^�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?0���Schaut nicht auf, $N. Senkt den Kopf, als würde ich mit Euch beten. Gut. Für das Lager bin ich die Klagefrau, und eine Klagefrau fragt niemand aus.
+
+Die Grabredner zerren die Toten mit Gewalt zurück. Wir nehmen nur, was die Sterbenden bereits losgelassen haben. Lernt diesen Unterschied gut. Mehr trennt uns nicht von ihnen.���Do not look up, $N. Bow your head, as if I were praying with you. Good. To the camp I am the mourner, and nobody questions a mourner.
+
+The gravespeakers drag the dead back by force. What we take is only what the dying have already let go. Learn the difference well. It is all that separates us.���Ne levez pas les yeux, $N. Baissez la tête, comme si je priais avec vous. Bien. Pour le camp, je suis la pleureuse, et personne n'interroge une pleureuse.
+
+Les parle-tombes ramènent les morts de force. Nous ne prenons que ce que les mourants ont déjà lâché. Apprenez bien cette différence. Rien d'autre ne nous sépare d'eux.���Не поднимайте глаз, $N. Склоните голову, будто я молюсь вместе с вами. Хорошо. Для лагеря я плакальщица, а плакальщиц не расспрашивают.
+
+Глашатаи могил тащат мёртвых назад силой. Мы берём лишь то, что умирающие уже отпустили. Запомните эту разницу. Больше нас от них ничто не отделяет.
+�]"Nerith Vael - Other Classes Gossip�My condolences, $N. You have lost nobody? Then you are early.
+
+I weep for those who have no one else to do it. It is quiet work. If you came for lessons, the others in this row are louder and far better company. *�"What keeps you at the Barrowfront? ^�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?���Mein Beileid, $N. Ihr habt niemanden verloren? Dann seid Ihr früh dran.
+
+Ich weine um jene, um die sonst keiner weint. Es ist eine stille Arbeit. Falls Ihr Lektionen sucht: Die anderen in dieser Reihe sind lauter und weit bessere Gesellschaft.���My condolences, $N. You have lost nobody? Then you are early.
+
+I weep for those who have no one else to do it. It is quiet work. If you came for lessons, the others in this row are louder and far better company.���Mes condoléances, $N. Vous n'avez perdu personne ? Alors vous êtes en avance.
+
+Je pleure ceux que personne d'autre ne pleure. C'est un travail silencieux. Si vous cherchez des leçons, les autres de cette rangée sont plus bruyants et de bien meilleure compagnie.���Мои соболезнования, $N. Вы никого не потеряли? Значит, вы рано.
+
+Я плачу о тех, о ком больше некому. Работа тихая. Если вам нужны уроки, остальные в этом ряду громче, и общество их куда приятнее.
+�^!Nerith Vael - Why the Barrowfront�I listen. At night the wind carries their song across the mounds, and I am the only one here who understands enough of it to be afraid.
+
+The chaplain knows what I am, I think. He sets a second cup beside the kettle and never says for whom.  *�I have another question. \(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Ich höre zu. Nachts trägt der Wind ihren Gesang über die Hügel, und ich bin hier die Einzige, die genug davon versteht, um sich zu fürchten.
+
+Ich glaube, der Kaplan weiß, was ich bin. Er stellt einen zweiten Becher neben den Kessel und sagt nie, für wen.���I listen. At night the wind carries their song across the mounds, and I am the only one here who understands enough of it to be afraid.
+
+The chaplain knows what I am, I think. He sets a second cup beside the kettle and never says for whom.���J'écoute. La nuit, le vent porte leur chant par-dessus les tertres, et je suis la seule ici à en comprendre assez pour avoir peur.
+
+Le chapelain sait ce que je suis, je crois. Il pose une seconde tasse près de la bouilloire et ne dit jamais pour qui.���Я слушаю. Ночью ветер несёт их песню над курганами, и только я здесь понимаю её достаточно, чтобы бояться.
+
+Думаю, капеллан знает, кто я. Он ставит рядом с котелком вторую кружку и никогда не говорит, для кого.
+�_Nerith Vael - Advice�Let your curses do the work, $N. Lay them down, step back and be patient. Shadow is never in a hurry.
+
+And should the song from the mounds ever sound beautiful to you, leave at once. Come to me. Do not finish the tune.  *�I have another question. \�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Lasst Eure Flüche die Arbeit tun, $N. Sprecht sie aus, tretet zurück und habt Geduld. Der Schatten hat es nie eilig.
+
+Und sollte Euch der Gesang aus den Hügeln je schön vorkommen, dann geht sofort. Kommt zu mir. Summt die Weise nicht zu Ende.���Let your curses do the work, $N. Lay them down, step back and be patient. Shadow is never in a hurry.
+
+And should the song from the mounds ever sound beautiful to you, leave at once. Come to me. Do not finish the tune.���Laissez vos malédictions faire le travail, $N. Posez-les, reculez et patientez. L'ombre n'est jamais pressée.
+
+Et si un jour le chant des tertres vous semble beau, partez aussitôt. Venez me voir. Ne terminez pas l'air.���Пусть за вас работают проклятия, $N. Наложите их, отступите и ждите. Тень никогда не спешит.
+
+А если песня курганов однажды покажется вам красивой, уходите сразу. Идите ко мне. И не допевайте мелодию.
+�`Quinn Aldery - Class Gossip�I heard you at the gate, $N. Left boot, loose heel. Do not worry, the dead hear badly. The people who raise them do not.
+
+Ten steps nearer without a sound is worth more than a better blade. Want to learn how to get them? *�Teach me to walk unheard.(�#Lehrt mich, ungehört zu gehen.�Teach me to walk unheard.�'#Apprenez-moi à marcher sans bruit.�:6Научите меня ходить неслышно.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�#Any advice for a scout on the road? c�40Habt Ihr einen Rat für Späher auf der Straße?�'#Any advice for a scout on the road?�,(Un conseil pour un éclaireur en route ?�GCЧто посоветуете разведчику в дороге?*�"What keeps you at the Barrowfront? b�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?0���Ich habe Euch schon am Tor gehört, $N. Linker Stiefel, lockerer Absatz. Keine Sorge, die Toten hören schlecht. Die Leute, die sie wecken, leider nicht.
+
+Zehn lautlose Schritte näher sind mehr wert als eine bessere Klinge. Wollt Ihr lernen, wie man sie macht?���I heard you at the gate, $N. Left boot, loose heel. Do not worry, the dead hear badly. The people who raise them do not.
+
+Ten steps nearer without a sound is worth more than a better blade. Want to learn how to get them?���Je vous ai entendu dès la porte, $N. Botte gauche, talon qui bouge. Rassurez-vous, les morts entendent mal. Ceux qui les réveillent, non.
+
+Dix pas de plus sans un bruit valent mieux qu'une meilleure lame. Voulez-vous apprendre à les faire ?���Я услышал вас ещё у ворот, $N. Левый сапог, каблук шатается. Не волнуйтесь, мёртвые слышат плохо. А вот те, кто их поднимает, — хорошо.
+
+Десять бесшумных шагов стоят дороже хорошего клинка. Хотите научиться их делать?
+�a#Quinn Aldery - Other Classes Gossip�Honest answer, $N? You walk like a wagon. That is fine, some battles need a wagon.
+
+Try Dray if you like iron, Corvain if you like smoke, Merek if you like mornings. And if you go out between the mounds, follow the white pebbles. I put them there. *�"What keeps you at the Barrowfront? b�+'Was hält Euch an der Hügelgrab-Front?�&"What keeps you at the Barrowfront?�51Qu'est-ce qui vous retient au front des tumulus ?�?;Что держит вас здесь, у курганов?���Ehrliche Antwort, $N? Ihr geht wie ein Fuhrwerk. Das macht nichts, manche Schlacht braucht ein Fuhrwerk.
+
+Versucht es bei Dray, wenn Ihr Eisen mögt, bei Corvain, wenn Ihr Rauch mögt, und bei Merek, wenn Ihr den Morgen mögt. Und wenn Ihr zwischen die Hügel geht, folgt den weißen Kieseln. Die habe ich gelegt.���Honest answer, $N? You walk like a wagon. That is fine, some battles need a wagon.
+
+Try Dray if you like iron, Corvain if you like smoke, Merek if you like mornings. And if you go out between the mounds, follow the white pebbles. I put them there.���Une réponse franche, $N ? Vous marchez comme un chariot. Ce n'est pas grave, certaines batailles ont besoin d'un chariot.
+
+Voyez Dray si vous aimez le fer, Corvain si vous aimez la fumée, Merek si vous aimez les matins. Et si vous allez entre les tertres, suivez les cailloux blancs. C'est moi qui les ai posés.���Честно, $N? Вы ходите как телега. Ничего, иной битве нужна и телега.
+
+Попробуйте Дрея, если любите железо, Корвейн, если любите дым, и Мерек, если любите утро. А если пойдёте меж курганов, держитесь белых камешков. Их положил я.
+�b"Quinn Aldery - Why the Barrowfront�Somebody has to know the way out. Everybody here can tell you how to get in.
+
+I mark a path between the mounds with white pebbles. Every morning a few of them have moved, and always toward the big mound. Brialla thinks it is crows. I have stopped telling her that crows sleep at night.  *�I have another question. `(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Irgendwer muss den Weg hinaus kennen. Den Weg hinein kann Euch hier jeder erklären.
+
+Ich markiere einen Pfad zwischen den Hügeln mit weißen Kieseln. Jeden Morgen liegen ein paar davon woanders, und immer näher am großen Hügel. Brialla hält es für Krähen. Ich sage ihr nicht mehr, dass Krähen nachts schlafen.���Somebody has to know the way out. Everybody here can tell you how to get in.
+
+I mark a path between the mounds with white pebbles. Every morning a few of them have moved, and always toward the big mound. Brialla thinks it is crows. I have stopped telling her that crows sleep at night.���Il faut bien que quelqu'un connaisse la sortie. L'entrée, tout le monde ici peut vous l'expliquer.
+
+Je marque un sentier entre les tertres avec des cailloux blancs. Chaque matin, quelques-uns ont bougé, et toujours vers le grand tertre. Brialla pense que ce sont des corbeaux. J'ai cessé de lui dire que les corbeaux dorment la nuit.���Кто-то должен знать дорогу обратно. Дорогу туда вам здесь покажет каждый.
+
+Я отмечаю тропу меж курганов белыми камешками. Каждое утро несколько из них лежат не там, и всегда ближе к большому кургану. Бриалла думает, что это вороны. Я уже не говорю ей, что ночью вороны спят.
+�cQuinn Aldery - Advice�Wait. That is the whole trick, $N. Count how many there are, count again, then pick the one the others are not looking at.
+
+And always know two ways back. One is a plan. Two is a chance.  *�I have another question. `�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Warten. Das ist der ganze Trick, $N. Zählt, wie viele es sind, zählt noch einmal, und dann nehmt Euch den, auf den die anderen nicht achten.
+
+Und kennt immer zwei Wege zurück. Einer ist ein Plan. Zwei sind eine Chance.���Wait. That is the whole trick, $N. Count how many there are, count again, then pick the one the others are not looking at.
+
+And always know two ways back. One is a plan. Two is a chance.���Attendre. Toute l'astuce est là, $N. Comptez combien ils sont, recomptez, puis choisissez celui que les autres ne regardent pas.
+
+Et connaissez toujours deux chemins de retour. Un seul, c'est un plan. Deux, c'est une chance.���Ждать. В этом вся хитрость, $N. Сосчитайте, сколько их, пересчитайте и выберите того, на кого другие не смотрят.
+
+И всегда знайте два пути назад. Один — это план. Два — это шанс.
+�dGareth Lowe - Class Gossip�Good posture, $N. The road has not beaten it out of you. Welcome to the terrace.
+
+A warrior who only knows how to hit is a hammer. I teach swords. When to strike, when to give ground, and when a raised shield ends the argument. Shall we begin? *�(I am ready for your lesson, Swordmaster.(�51Ich bin bereit für Eure Lektion, Schwertmeister.�,(I am ready for your lesson, Swordmaster.�-)Donnez-moi votre leçon, maître d'armes.�62Дайте мне урок, мастер меча.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�%Any advice for a warrior on the road? g�40Habt Ihr einen Rat für Krieger auf der Straße?�)%Any advice for a warrior on the road?�*&Un conseil pour un guerrier en route ?�=9Что посоветуете воину в дороге?*�#How did you come to teach in Haven? f�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�62Comment en êtes-vous venu à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?0���Gute Haltung, $N. Die Straße hat sie Euch nicht ausgetrieben. Willkommen auf der Terrasse.
+
+Ein Krieger, der nur zuschlagen kann, ist ein Hammer. Ich unterrichte Schwerter. Wann man schlägt, wann man weicht und wann ein erhobener Schild den Streit beendet. Wollen wir beginnen?���Good posture, $N. The road has not beaten it out of you. Welcome to the terrace.
+
+A warrior who only knows how to hit is a hammer. I teach swords. When to strike, when to give ground, and when a raised shield ends the argument. Shall we begin?���Belle posture, $N. La route ne vous l'a pas fait perdre. Bienvenue sur la terrasse.
+
+Un guerrier qui ne sait que frapper est un marteau. Moi, j'enseigne l'épée. Quand frapper, quand céder du terrain, et quand un bouclier levé met fin à la dispute. Commençons-nous ?���Хорошая осанка, $N. Дорога её не выбила. Добро пожаловать на террасу.
+
+Воин, который умеет только бить, — это молот. Я учу мечу. Когда ударить, когда уступить и когда поднятый щит решает спор. Начнём?
+�e"Gareth Lowe - Other Classes Gossip�A pleasure, $N, but your path is not mine, and I do not hand a sword to someone who is better off without one.
+
+Your teacher stands on this terrace as well. Magistra Crest for the arcane, Mother Agatha for the Light, Ranger Reed for the wild. Take your time. The view costs nothing. *�#How did you come to teach in Haven? f�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�62Comment en êtes-vous venu à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?���Es ist mir eine Freude, $N, doch Euer Weg ist nicht der meine, und ich drücke niemandem ein Schwert in die Hand, der ohne besser dran ist.
+
+Auch Ihr findet auf dieser Terrasse Euren Lehrer. Magistra Crest für das Arkane, Mutter Agatha für das Licht, Waldläuferin Reed für die Wildnis. Lasst Euch Zeit. Die Aussicht kostet nichts.���A pleasure, $N, but your path is not mine, and I do not hand a sword to someone who is better off without one.
+
+Your teacher stands on this terrace as well. Magistra Crest for the arcane, Mother Agatha for the Light, Ranger Reed for the wild. Take your time. The view costs nothing.���Enchanté, $N, mais votre voie n'est pas la mienne, et je ne mets pas une épée dans une main qui se porte mieux sans.
+
+Vous trouverez aussi votre maître sur cette terrasse. Magistra Crest pour l'arcane, mère Agatha pour la Lumière, la rôdeuse Reed pour la nature. Prenez votre temps. La vue ne coûte rien.���Рад знакомству, $N, но ваш путь не мой, и я не даю меч тому, кому лучше без него.
+
+Ваш наставник тоже здесь, на террасе. Магистра Крест учит магии, матушка Агата — Свету, следопыт Рид — жизни в глуши. Не спешите. Вид отсюда бесплатный.
+�fGareth Lowe - Why Haven�Captain Ashby lost a bet. He said nobody could disarm four of his guards before the fountain froze over. It was a mild winter, so I had time to be polite about it.
+
+Now I drill the Watch at dawn and travelers for the rest of the day. The travelers complain less.  *�I have another question. d(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Hauptmann Ashby hat eine Wette verloren. Er meinte, niemand könne vier seiner Wachen entwaffnen, ehe der Brunnen zufriert. Der Winter war mild, also konnte ich mir Zeit lassen und höflich bleiben.
+
+Seitdem übe ich im Morgengrauen mit der Wache und den Rest des Tages mit Reisenden. Die Reisenden jammern weniger.���Captain Ashby lost a bet. He said nobody could disarm four of his guards before the fountain froze over. It was a mild winter, so I had time to be polite about it.
+
+Now I drill the Watch at dawn and travelers for the rest of the day. The travelers complain less.���Le capitaine Ashby a perdu un pari. Il disait que personne ne désarmerait quatre de ses gardes avant que la fontaine ne gèle. L'hiver fut doux, j'ai donc eu le temps d'y mettre les formes.
+
+Depuis, j'entraîne le Guet à l'aube et les voyageurs le reste du jour. Les voyageurs se plaignent moins.���Капитан Эшби проиграл пари. Он уверял, что никто не обезоружит четверых его стражников, пока не замёрзнет фонтан. Зима выдалась мягкой, так что я успел проделать это вежливо.
+
+Теперь на рассвете я гоняю стражу, а весь остальной день — путников. Путники жалуются меньше.
+�gGareth Lowe - Advice�Watch the shoulders, $N, not the blade. The blade lies, the shoulder never does.
+
+And choose your ground before you choose your enemy. With a wall at your back, three opponents are one at a time. In an open field, they are three.  *�I have another question. d�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Achtet auf die Schultern, $N, nicht auf die Klinge. Die Klinge lügt, die Schulter nie.
+
+Und wählt erst den Boden, dann den Gegner. Mit einer Wand im Rücken kommen drei Gegner einer nach dem anderen. Auf freiem Feld kommen sie zu dritt.���Watch the shoulders, $N, not the blade. The blade lies, the shoulder never does.
+
+And choose your ground before you choose your enemy. With a wall at your back, three opponents are one at a time. In an open field, they are three.���Regardez les épaules, $N, pas la lame. La lame ment, l'épaule jamais.
+
+Et choisissez le terrain avant de choisir l'ennemi. Dos au mur, trois adversaires viennent un par un. En plein champ, ils viennent à trois.���Следите за плечами, $N, а не за клинком. Клинок лжёт, плечо — никогда.
+
+И сперва выбирайте место, а потом врага. Со стеной за спиной трое противников подходят по одному. В чистом поле их трое.
+�hIlyana Crest - Class Gossip�Punctual, $N. That already places you above most of my students.
+
+I care little for how large your flame is. I care whether it is where you wanted it, when you wanted it, and gone when you are done. Show me your hands. Then we shall see about the rest. *�Correct my form, Magistra.(�$ Korrigiert meine Form, Magistra.�Correct my form, Magistra.�"Corrigez mes gestes, Magistra.�?;Поправьте мою технику, магистра.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�"Any advice for a mage on the road? k�3/Habt Ihr einen Rat für Magier auf der Straße?�&"Any advice for a mage on the road?�&"Un conseil pour un mage en route ?�;7Что посоветуете магу в дороге?*�#How did you come to teach in Haven? j�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�73Comment en êtes-vous venue à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?0���Pünktlich, $N. Damit seid Ihr den meisten meiner Schüler schon voraus.
+
+Wie groß Eure Flamme ist, kümmert mich wenig. Mich kümmert, ob sie dort brennt, wo Ihr sie wolltet, wann Ihr sie wolltet, und ob sie erlischt, wenn Ihr fertig seid. Zeigt mir Eure Hände. Dann sehen wir weiter.���Punctual, $N. That already places you above most of my students.
+
+I care little for how large your flame is. I care whether it is where you wanted it, when you wanted it, and gone when you are done. Show me your hands. Then we shall see about the rest.���À l'heure, $N. Voilà qui vous place déjà au-dessus de la plupart de mes élèves.
+
+La taille de votre flamme m'importe peu. Ce qui m'importe, c'est qu'elle soit où vous la vouliez, quand vous la vouliez, et qu'elle disparaisse quand vous avez fini. Montrez-moi vos mains. Nous verrons ensuite.���Вы пунктуальны, $N. Уже одним этим вы обошли большинство моих учеников.
+
+Размер вашего пламени меня мало волнует. Важно, чтобы оно было там, где вы хотели, тогда, когда вы хотели, и погасло, когда вы закончите. Покажите руки. А дальше посмотрим.
+�i#Ilyana Crest - Other Classes Gossip�I could explain the theory to you, $N. It would take four years, and at the end of it you would still need matches.
+
+That is not a flaw. Ask the Swordmaster, Mother Agatha or the Ranger, whichever you find least tiring. They are all quite competent. Do not tell them I said so. *�#How did you come to teach in Haven? j�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�73Comment en êtes-vous venue à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?���Ich könnte Euch die Theorie erklären, $N. Es würde vier Jahre dauern, und am Ende brauchtet Ihr noch immer einen Feuerstein.
+
+Das ist kein Makel. Fragt den Schwertmeister, Mutter Agatha oder die Waldläuferin, je nachdem, wer Euch am wenigsten ermüdet. Sie verstehen alle ihr Handwerk. Verratet ihnen nicht, dass ich das gesagt habe.���I could explain the theory to you, $N. It would take four years, and at the end of it you would still need matches.
+
+That is not a flaw. Ask the Swordmaster, Mother Agatha or the Ranger, whichever you find least tiring. They are all quite competent. Do not tell them I said so.���Je pourrais vous expliquer la théorie, $N. Cela prendrait quatre ans, et à la fin il vous faudrait toujours un silex.
+
+Ce n'est pas un défaut. Voyez le maître d'armes, mère Agatha ou la rôdeuse, selon qui vous fatigue le moins. Tous sont fort compétents. Ne leur dites pas que je l'ai dit.���Я могла бы объяснить вам теорию, $N. Это заняло бы четыре года, а под конец вам всё равно понадобилось бы огниво.
+
+Это не изъян. Обратитесь к мастеру меча, матушке Агате или следопыту — к тому, кто утомит вас меньше. Все они знают своё дело. Только не говорите им, что я это сказала.
+�jIlyana Crest - Why Haven�By way of a chimney. The inn's caught fire on the evening I arrived, and I put it out from across the square without waking a single guest.
+
+The next morning there were eleven children at my door with sooty faces and a great deal of enthusiasm. Somebody had to teach them the second half of the lesson.  *�I have another question. h(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Durch einen Schornstein. Der des Gasthauses fing an dem Abend Feuer, als ich ankam, und ich habe ihn quer über den Platz gelöscht, ohne einen einzigen Gast zu wecken.
+
+Am nächsten Morgen standen elf Kinder mit rußigen Gesichtern und sehr viel Begeisterung vor meiner Tür. Irgendjemand musste ihnen die zweite Hälfte der Lektion beibringen.���By way of a chimney. The inn's caught fire on the evening I arrived, and I put it out from across the square without waking a single guest.
+
+The next morning there were eleven children at my door with sooty faces and a great deal of enthusiasm. Somebody had to teach them the second half of the lesson.���Grâce à une cheminée. Celle de l'auberge a pris feu le soir de mon arrivée, et je l'ai éteinte depuis l'autre côté de la place sans réveiller un seul client.
+
+Le lendemain matin, onze enfants au visage noir de suie et débordant d'enthousiasme attendaient à ma porte. Il fallait bien que quelqu'un leur enseigne la seconde moitié de la leçon.���Благодаря дымоходу. В трактире он загорелся в тот вечер, когда я приехала, и я потушила его через всю площадь, не разбудив ни одного постояльца.
+
+Наутро у моей двери стояли одиннадцать детей с чумазыми лицами и большим воодушевлением. Кто-то должен был преподать им вторую половину урока.
+�kIlyana Crest - Advice�Finish the spell you have begun, $N, or do not begin it. Half a spell is only a loud way of standing still.
+
+If an enemy reaches you, stop casting and start moving. Distance first, elegance later. I have seen brilliant minds die of pride in the middle of a sentence.  *�I have another question. h�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Beendet den Zauber, den Ihr begonnen habt, $N, oder beginnt ihn gar nicht erst. Ein halber Zauber ist nur eine laute Art, herumzustehen.
+
+Erreicht Euch ein Feind, dann hört auf zu zaubern und bewegt Euch. Erst Abstand, dann Eleganz. Ich habe brillante Köpfe mitten im Satz an ihrem Stolz sterben sehen.���Finish the spell you have begun, $N, or do not begin it. Half a spell is only a loud way of standing still.
+
+If an enemy reaches you, stop casting and start moving. Distance first, elegance later. I have seen brilliant minds die of pride in the middle of a sentence.���Finissez le sort que vous avez commencé, $N, ou ne le commencez pas. Un demi-sort n'est qu'une façon bruyante de rester planté là.
+
+Si un ennemi vous atteint, cessez d'incanter et bougez. La distance d'abord, l'élégance ensuite. J'ai vu de brillants esprits mourir d'orgueil au milieu d'une phrase.���Начали заклинание — закончите его, $N, или не начинайте вовсе. Полузаклинание — это всего лишь громкий способ стоять на месте.
+
+Если враг добрался до вас, бросьте чары и двигайтесь. Сначала расстояние, потом изящество. Я видела, как блестящие умы гибли от гордости на полуслове.
+�l Agatha Brightwell - Class Gossip�There you are, child. You look thin, $N. Do they feed nobody in Oakenshire?
+
+The Light has been busy with you, I can see that. Now it wants your hands to catch up with your heart. Come, stand in the sun beside me. It is easier to learn when one is warm. *�Teach me, Mother.(�Lehrt mich, Mutter.�Teach me, Mother.�Enseignez-moi, ma mère.�($Учите меня, матушка.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�$Any advice for a cleric on the road? o�51Habt Ihr einen Rat für Kleriker auf der Straße?�($Any advice for a cleric on the road?�'#Un conseil pour un clerc en route ?�A=Что посоветуете клирику в дороге?*�#How did you come to teach in Haven? n�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�73Comment en êtes-vous venue à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?0���Da seid Ihr ja, mein Kind. Dünn seht Ihr aus, $N. Gibt man in Oakenshire niemandem zu essen?
+
+Das Licht war fleißig mit Euch, das sehe ich. Nun möchte es, dass Eure Hände Euer Herz einholen. Kommt, stellt Euch zu mir in die Sonne. Es lernt sich leichter, wenn man es warm hat.���There you are, child. You look thin, $N. Do they feed nobody in Oakenshire?
+
+The Light has been busy with you, I can see that. Now it wants your hands to catch up with your heart. Come, stand in the sun beside me. It is easier to learn when one is warm.���Vous voilà, mon enfant. Vous avez maigri, $N. On ne nourrit donc personne à Oakenshire ?
+
+La Lumière a bien travaillé avec vous, je le vois. À présent, elle veut que vos mains rattrapent votre cœur. Venez au soleil près de moi. On apprend mieux quand on a chaud.���Вот и вы, дитя. Исхудали, $N. В Океншире что, никого не кормят?
+
+Свет хорошо над вами потрудился, я вижу. Теперь он хочет, чтобы руки догнали сердце. Идите ко мне, на солнышко. В тепле учиться легче.
+�m(Agatha Brightwell - Other Classes Gossip�No calling to the Light, $N? That is quite all right. It takes all sorts to fill a town, and somebody has to bake the bread.
+
+Your own teacher will not be far, they all stand about on this terrace like hens. But if your heart is heavy, come back. That I can do for anyone. *�#How did you come to teach in Haven? n�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�73Comment en êtes-vous venue à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?���Nicht zum Licht berufen, $N? Das ist völlig in Ordnung. Eine Stadt braucht allerlei Leute, und irgendwer muss das Brot backen.
+
+Euer Lehrer ist gewiss nicht weit, sie stehen alle auf dieser Terrasse herum wie die Hühner. Doch wenn Euch das Herz schwer ist, kommt wieder. Dafür bin ich für jeden da.���No calling to the Light, $N? That is quite all right. It takes all sorts to fill a town, and somebody has to bake the bread.
+
+Your own teacher will not be far, they all stand about on this terrace like hens. But if your heart is heavy, come back. That I can do for anyone.���La Lumière ne vous a pas appelé, $N ? Ce n'est rien. Il faut de tout pour remplir une ville, et quelqu'un doit bien faire le pain.
+
+Votre maître n'est sûrement pas loin, ils sont tous plantés sur cette terrasse comme des poules. Mais si vous avez le cœur lourd, revenez. Pour cela, je suis là pour tout le monde.���Свет вас не призвал, $N? Ничего страшного. Городу нужны всякие люди, и кто-то должен печь хлеб.
+
+Ваш наставник наверняка рядом, они все топчутся на этой террасе, как куры. Но если на сердце тяжело — возвращайтесь. С этим я помогу любому.
+�nAgatha Brightwell - Why Haven�I was sent here to found a chapel, forty years ago. We never had the money for a roof. So I teach on the terrace, and in all that time it has rained on me less than you would think.
+
+Half the Watch learned their letters from me. Captain Ashby still cannot spell 'reinforcements'.  *�I have another question. l(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Vor vierzig Jahren hat man mich geschickt, um hier eine Kapelle zu gründen. Für ein Dach hat das Geld nie gereicht. Also lehre ich auf der Terrasse, und in all der Zeit bin ich seltener nass geworden, als Ihr denkt.
+
+Die halbe Wache hat bei mir das Schreiben gelernt. Hauptmann Ashby weiß bis heute nicht, wie man 'Verstärkung' buchstabiert.���I was sent here to found a chapel, forty years ago. We never had the money for a roof. So I teach on the terrace, and in all that time it has rained on me less than you would think.
+
+Half the Watch learned their letters from me. Captain Ashby still cannot spell 'reinforcements'.���On m'a envoyée ici il y a quarante ans pour fonder une chapelle. Nous n'avons jamais eu de quoi payer un toit. J'enseigne donc sur la terrasse, et pendant tout ce temps, il a plu sur moi moins que vous ne le pensez.
+
+La moitié du Guet a appris à écrire avec moi. Le capitaine Ashby ne sait toujours pas épeler « renforts ».���Сорок лет назад меня прислали основать здесь часовню. На крышу денег так и не нашлось. Вот я и учу на террасе, и за всё это время мокла реже, чем вы думаете.
+
+Полстражи выучилось у меня грамоте. Капитан Эшби до сих пор не может написать «подкрепление».
+�oAgatha Brightwell - Advice�Do not try to save everyone at once, $N. Look around, find who needs you most, and begin there. Then look again.
+
+And sit down between two fights. The Light does not get tired, but you do. I have never yet met a prayer that was improved by fainting.  *�I have another question. l�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Versucht nicht, alle auf einmal zu retten, $N. Schaut Euch um, findet heraus, wer Euch am nötigsten braucht, und fangt dort an. Dann schaut Euch wieder um.
+
+Und setzt Euch zwischen zwei Kämpfen hin. Das Licht wird nicht müde, Ihr schon. Mir ist noch kein Gebet begegnet, das durch eine Ohnmacht besser geworden wäre.���Do not try to save everyone at once, $N. Look around, find who needs you most, and begin there. Then look again.
+
+And sit down between two fights. The Light does not get tired, but you do. I have never yet met a prayer that was improved by fainting.���N'essayez pas de sauver tout le monde à la fois, $N. Regardez autour de vous, trouvez qui a le plus besoin de vous et commencez par là. Puis regardez encore.
+
+Et asseyez-vous entre deux combats. La Lumière ne se fatigue pas, mais vous, si. Je n'ai encore jamais vu de prière qu'un évanouissement ait améliorée.���Не пытайтесь спасти всех сразу, $N. Оглядитесь, найдите того, кому вы нужнее всего, и начните с него. Потом оглядитесь снова.
+
+И присаживайтесь между боями. Свет не устаёт, а вы — да. Я ещё не встречала молитвы, которой пошёл бы на пользу обморок.
+�pEdwin Sorrel - Class Gossip�Ah, $N. You are here about the evening sky, naturally. That is what I teach in Haven, should anyone ask. The stars, and the hour just before them.
+
+Walk a little closer to the wall, where our shadows meet. There. Now we can speak of what you truly came for. *�)Teach me about the hour before the stars.(�*&Lehrt mich die Stunde vor den Sternen.�-)Teach me about the hour before the stars.�51Parlez-moi de l'heure qui précède les étoiles.�HDРасскажите мне о часе перед звёздами.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*� How do I keep my studies hidden? s�*&Wie halte ich meine Studien verborgen?�$ How do I keep my studies hidden?�*&Comment garder mes études secrètes ?�;7Как мне скрывать свои занятия?*�#How did you come to teach in Haven? r�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�62Comment en êtes-vous venu à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?0���Ah, $N. Ihr kommt natürlich wegen des Abendhimmels. Den unterrichte ich in Haven, falls jemand fragt. Die Sterne und die Stunde kurz davor.
+
+Tretet etwas näher an die Mauer, dorthin, wo sich unsere Schatten berühren. So. Nun können wir über das reden, weswegen Ihr wirklich hier seid.���Ah, $N. You are here about the evening sky, naturally. That is what I teach in Haven, should anyone ask. The stars, and the hour just before them.
+
+Walk a little closer to the wall, where our shadows meet. There. Now we can speak of what you truly came for.���Ah, $N. Vous venez pour le ciel du soir, naturellement. C'est ce que j'enseigne à Havre, si on vous le demande. Les étoiles, et l'heure qui les précède.
+
+Approchez-vous un peu du mur, là où nos ombres se touchent. Voilà. Nous pouvons maintenant parler de ce qui vous amène vraiment.���А, $N. Вы, разумеется, по поводу вечернего неба. Его я и преподаю в Хейвене, если кто спросит. Звёзды и час перед ними.
+
+Подойдите ближе к стене, туда, где сходятся наши тени. Вот так. Теперь можно поговорить о том, зачем вы пришли на самом деле.
+�q#Edwin Sorrel - Other Classes Gossip�Good day, $N. Do you care for astronomy? No? A pity. It is mostly standing about in the cold with a sore neck.
+
+My colleagues teach more lively subjects. The Swordmaster shouts, the Magistra sighs, Mother Agatha will feed you. I can recommend all three. *�#How did you come to teach in Haven? r�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�62Comment en êtes-vous venu à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?���Guten Tag, $N. Habt Ihr etwas für Sternkunde übrig? Nein? Schade. Meistens steht man dabei in der Kälte und hat einen steifen Nacken.
+
+Meine Kollegen lehren lebhaftere Fächer. Der Schwertmeister ruft, die Magistra seufzt, und Mutter Agatha gibt Euch zu essen. Ich kann alle drei empfehlen.���Good day, $N. Do you care for astronomy? No? A pity. It is mostly standing about in the cold with a sore neck.
+
+My colleagues teach more lively subjects. The Swordmaster shouts, the Magistra sighs, Mother Agatha will feed you. I can recommend all three.���Bonjour, $N. Vous intéressez-vous à l'astronomie ? Non ? Dommage. On y reste surtout debout dans le froid, avec un torticolis.
+
+Mes collègues enseignent des matières plus vivantes. Le maître d'armes crie, la Magistra soupire, et mère Agatha vous nourrira. Je vous recommande les trois.���Добрый день, $N. Увлекаетесь астрономией? Нет? Жаль. По большей части это стояние на холоде с затёкшей шеей.
+
+Мои коллеги учат вещам поживее. Мастер меча кричит, магистра вздыхает, а матушка Агата вас накормит. Рекомендую всех троих.
+�rEdwin Sorrel - Why Haven�A city is the best hiding place there is. In a village, everyone knows whose candle burns late. Here a hundred candles do.
+
+Mother Agatha asked me once what an astronomer does on cloudy nights. I told her he worries. She laughed, and she has saved me a seat out of the rain ever since.  *�I have another question. p(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Es gibt kein besseres Versteck als eine Stadt. In einem Dorf weiß jeder, wessen Kerze spät noch brennt. Hier brennen hundert.
+
+Mutter Agatha hat mich einmal gefragt, was ein Sternkundler in wolkigen Nächten tut. Sich Sorgen machen, habe ich gesagt. Sie hat gelacht, und seitdem hält sie mir bei Regen einen trockenen Platz frei.���A city is the best hiding place there is. In a village, everyone knows whose candle burns late. Here a hundred candles do.
+
+Mother Agatha asked me once what an astronomer does on cloudy nights. I told her he worries. She laughed, and she has saved me a seat out of the rain ever since.���Il n'y a pas de meilleure cachette qu'une ville. Au village, chacun sait à qui est la bougie qui brûle tard. Ici, il en brûle cent.
+
+Mère Agatha m'a demandé un jour ce que fait un astronome par temps couvert. Il s'inquiète, ai-je répondu. Elle a ri, et depuis, elle me garde une place au sec quand il pleut.���Нет укрытия лучше города. В деревне каждый знает, чья свеча горит допоздна. Здесь их горит сотня.
+
+Матушка Агата как-то спросила, что делает астроном в облачные ночи. Тревожится, ответил я. Она рассмеялась и с тех пор в дождь бережёт для меня сухое место.
+�sEdwin Sorrel - Advice�Never let your duskling fight alone, $N, and never let it think it could. It is loyal for as long as you are interesting.
+
+Spread your shadows thin. One curse on each of three enemies serves you better than three on one. And in town, for pity's sake, smile now and then.  *�I have another question. p�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Lasst Euren Dämmerling nie allein kämpfen, $N, und lasst ihn nie glauben, er könnte es. Er ist treu, solange Ihr interessant bleibt.
+
+Verteilt Eure Schatten. Je ein Fluch auf drei Gegnern nützt Euch mehr als drei auf einem. Und in der Stadt lächelt um Himmels willen ab und zu.���Never let your duskling fight alone, $N, and never let it think it could. It is loyal for as long as you are interesting.
+
+Spread your shadows thin. One curse on each of three enemies serves you better than three on one. And in town, for pity's sake, smile now and then.���Ne laissez jamais votre crépusculin combattre seul, $N, et ne le laissez jamais croire qu'il le pourrait. Il est loyal tant que vous restez intéressant.
+
+Répartissez vos ombres. Une malédiction sur chacun de trois ennemis vaut mieux que trois sur un seul. Et en ville, par pitié, souriez de temps en temps.���Никогда не пускайте своего бесёнка в бой одного, $N, и не давайте ему думать, что он справится. Он верен, пока вы ему интересны.
+
+Распределяйте тени. По одному проклятию на трёх врагов полезнее, чем три на одного. И в городе, ради всего святого, хоть иногда улыбайтесь.
+�tTamsin Reed - Class Gossip�You found me by looking, $N, not by asking. That is a good start.
+
+People think a scout needs a forest. A town has more branches, they are just made of stone. I can teach you to use both. Got a moment, before the terrace fills up? *�!Teach me to see what others miss.(�/+Lehrt mich zu sehen, was andere übersehen.�%!Teach me to see what others miss.�40Apprenez-moi à voir ce que les autres manquent.�TPНаучите меня видеть то, что упускают другие.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�#Any advice for a scout on the road? w�40Habt Ihr einen Rat für Späher auf der Straße?�'#Any advice for a scout on the road?�,(Un conseil pour un éclaireur en route ?�GCЧто посоветуете разведчику в дороге?*�#How did you come to teach in Haven? v�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�73Comment en êtes-vous venue à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?0���Ihr habt mich durch Hinsehen gefunden, $N, nicht durch Fragen. Das ist ein guter Anfang.
+
+Die Leute glauben, Späher bräuchten einen Wald. Eine Stadt hat mehr Äste, sie sind bloß aus Stein. Ich kann Euch beibringen, beides zu nutzen. Habt Ihr einen Augenblick, ehe sich die Terrasse füllt?���You found me by looking, $N, not by asking. That is a good start.
+
+People think a scout needs a forest. A town has more branches, they are just made of stone. I can teach you to use both. Got a moment, before the terrace fills up?���Vous m'avez trouvée en regardant, $N, pas en demandant. C'est un bon début.
+
+Les gens croient qu'un éclaireur a besoin d'une forêt. Une ville a plus de branches, elles sont seulement en pierre. Je peux vous apprendre à vous servir des deux. Un instant, avant que la terrasse ne se remplisse ?���Вы нашли меня глазами, $N, а не расспросами. Хорошее начало.
+
+Все думают, что разведчику нужен лес. В городе веток больше, просто они каменные. Я научу вас пользоваться и теми, и другими. Есть минутка, пока терраса не заполнилась?
+�u"Tamsin Reed - Other Classes Gossip�You are no scout, $N, but you did look at both doors when you came up the stairs. Keep doing that.
+
+Lessons for you are further along the terrace. If you would rather have a tip: The best view in Haven is from the Keep stairs just before sunset. No charge. *�#How did you come to teach in Haven? v�*&Wie kommt es, dass Ihr in Haven lehrt?�'#How did you come to teach in Haven?�73Comment en êtes-vous venue à enseigner à Havre ?�@<Как вышло, что вы учите в Хейвене?���Zum Spähen seid Ihr nicht gemacht, $N, aber Ihr habt auf der Treppe beide Türen im Blick gehabt. Behaltet das bei.
+
+Lektionen für Euch gibt es ein Stück weiter auf der Terrasse. Falls Ihr lieber einen Tipp wollt: Die beste Aussicht in Haven hat man kurz vor Sonnenuntergang von der Treppe des Bergfrieds. Kostet nichts.���You are no scout, $N, but you did look at both doors when you came up the stairs. Keep doing that.
+
+Lessons for you are further along the terrace. If you would rather have a tip: The best view in Haven is from the Keep stairs just before sunset. No charge.���Vous n'avez rien d'un éclaireur, $N, mais vous avez regardé les deux portes en montant l'escalier. Continuez.
+
+Vos leçons sont un peu plus loin sur la terrasse. Si vous préférez un conseil : la plus belle vue de Havre, c'est depuis l'escalier du donjon, juste avant le coucher du soleil. C'est gratuit.���Разведка — не ваше дело, $N, но на лестнице вы посмотрели на обе двери. Так и продолжайте.
+
+Ваши уроки чуть дальше по террасе. А если хотите совет: лучший вид в Хейвене — с лестницы цитадели перед самым закатом. Бесплатно.
+�vTamsin Reed - Why Haven�I guided a merchant here through the river valley and meant to leave the same night. Then the captain asked how I had passed his gate without anyone noticing.
+
+I told him. He turned rather pale and offered me a wage. I still sleep with the window open, though. Walls make me nervous.  *�I have another question. t(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Ich habe einen Händler durch das Flusstal hierhergeführt und wollte noch in derselben Nacht weiter. Dann fragte der Hauptmann, wie ich unbemerkt durch sein Tor gekommen sei.
+
+Ich habe es ihm gesagt. Er wurde ziemlich blass und hat mir einen Lohn angeboten. Bei offenem Fenster schlafe ich trotzdem. Mauern machen mich unruhig.���I guided a merchant here through the river valley and meant to leave the same night. Then the captain asked how I had passed his gate without anyone noticing.
+
+I told him. He turned rather pale and offered me a wage. I still sleep with the window open, though. Walls make me nervous.���J'ai guidé un marchand jusqu'ici par la vallée du fleuve et je comptais repartir la nuit même. Puis le capitaine m'a demandé comment j'avais franchi sa porte sans être vue.
+
+Je le lui ai dit. Il a pâli et m'a proposé un salaire. Je dors tout de même la fenêtre ouverte. Les murs me rendent nerveuse.���Я привела сюда купца через речную долину и собиралась уйти той же ночью. А капитан спросил, как я прошла через его ворота незамеченной.
+
+Я рассказала. Он побледнел и предложил мне жалованье. Но сплю я всё равно с открытым окном. В стенах мне неспокойно.
+�wTamsin Reed - Advice�Look up, $N. Nobody ever looks up, and that is why it works when we do it.
+
+Strike from behind if you can, and leave if you cannot. A fair fight is just a plan that went wrong. And keep the wind in your face, or every wolf in the valley will know what you had for breakfast.  *�I have another question. t�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Schaut nach oben, $N. Das tut nie jemand, und genau darum haben wir dort leichtes Spiel.
+
+Schlagt von hinten zu, wenn es geht, und verschwindet, wenn nicht. Ein fairer Kampf ist nur ein Plan, der schiefgegangen ist. Und behaltet den Wind im Gesicht, sonst weiß jeder Wolf im Tal, was Ihr gefrühstückt habt.���Look up, $N. Nobody ever looks up, and that is why it works when we do it.
+
+Strike from behind if you can, and leave if you cannot. A fair fight is just a plan that went wrong. And keep the wind in your face, or every wolf in the valley will know what you had for breakfast.���Levez les yeux, $N. Personne ne le fait jamais, et c'est pour cela que nous y sommes à notre aise.
+
+Frappez par-derrière si vous le pouvez, et partez si vous ne le pouvez pas. Un combat loyal n'est qu'un plan qui a mal tourné. Et gardez le vent de face, sinon tous les loups de la vallée sauront ce que vous avez mangé ce matin.���Смотрите вверх, $N. Никто этого не делает, потому нам там так удобно.
+
+Бейте со спины, если можете, и уходите, если нет. Честный бой — это просто план, который не удался. И держитесь лицом к ветру, иначе каждый волк в долине узнает, что вы ели на завтрак.
