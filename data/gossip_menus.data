@@ -75,3 +75,243 @@ But I walk my dog along the wall after the gates shut, and twice this month I ha
 �2Jory - ferry east landingFGrandad built this ferry, I just pull the rope. Over to the west bank? *m Take me across to the west bank.�Bringt mich ans Westufer.�$ Take me across to the west bank.�LHGroßvater hat diese Fähre gebaut, ich ziehe nur am Seil. Ans Westufer?�JFGrandad built this ferry, I just pull the rope. Over to the west bank?
 �3Old Tam - ferry west landing`Sit, if you can find a dry plank. The river tells it better than I do. Or shall I take you over? *l Take me across to the east bank.�Bringt mich ans Ostufer.�$ Take me across to the east bank.�{wSetzt Euch, wenn Ihr eine trockene Planke findet. Der Fluss erzählt es besser als ich. Oder soll ich Euch übersetzen?�d`Sit, if you can find a dry plank. The river tells it better than I do. Or shall I take you over?
 �!Bram Tollen - Gossip6So you are Elowen's new pair of hands. Mind the hooks. *�'Elowen sent me for the waxed sailcloth.(�84Elowen schickt mich wegen des gewachsten Segeltuchs.�+'Elowen sent me for the waxed sailcloth.�D@Ihr seid also Elowens neues Paar Hände. Vorsicht mit den Haken.�:6So you are Elowen's new pair of hands. Mind the hooks.
+�<Serah Wren - Class Gossip�Careful with your sleeves, $N, the brazier is lit.
+
+You can call fire and frost by name already, or you would not have made it past the gate. Out here that is only the first half. The second half is knowing when to stop. Shall we work on it? *�Teach me to master my magic.(�+'Lehrt mich, meine Magie zu beherrschen.� Teach me to master my magic.�($Apprenez-moi à maîtriser ma magie.�A=Научите меня владеть моей магией.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�"Any advice for a mage on the road? ?�3/Habt Ihr einen Rat für Magier auf der Straße?�&"Any advice for a mage on the road?�&"Un conseil pour un mage en route ?�;7Что посоветуете магу в дороге?*�What brings you to Briarwatch? >�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?0���Gebt auf Eure Ärmel acht, $N, das Kohlebecken brennt.
+
+Feuer und Frost ruft Ihr bereits beim Namen, sonst hättet Ihr es nicht durch das Tor geschafft. Hier draußen ist das nur die erste Hälfte. Die zweite ist zu wissen, wann man aufhört. Wollen wir daran arbeiten?���Careful with your sleeves, $N, the brazier is lit.
+
+You can call fire and frost by name already, or you would not have made it past the gate. Out here that is only the first half. The second half is knowing when to stop. Shall we work on it?���Attention à vos manches, $N, le brasero est allumé.
+
+Vous savez déjà appeler le feu et le givre par leur nom, sinon vous n'auriez pas dépassé la porte. Ici, ce n'est que la première moitié. La seconde, c'est de savoir quand s'arrêter. On y travaille ?���Осторожнее с рукавами, $N, жаровня горит.
+
+Огонь и лёд вы уже зовёте по имени, иначе не вышли бы за ворота. Здесь это лишь первая половина. Вторая — знать, когда остановиться. Поработаем над этим?
+�=!Serah Wren - Other Classes Gossip�The arcane does not stir around you, $N, and I will not pretend otherwise. That is no insult. Half this camp stands because of people who never lit a candle without flint.
+
+Ask Drillmaster Ashfield about steel, Sister Almira about the Light, or Trailmaster Slate about the woods. *�What brings you to Briarwatch? >�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?���Das Arkane regt sich nicht um Euch, $N, und ich werde nichts anderes behaupten. Das ist keine Beleidigung. Das halbe Lager steht nur dank Leuten, die nie eine Kerze ohne Feuerstein entzündet haben.
+
+Fragt Exerziermeister Ashfield nach Stahl, Schwester Almira nach dem Licht oder Fährtenmeister Slate nach dem Wald.���The arcane does not stir around you, $N, and I will not pretend otherwise. That is no insult. Half this camp stands because of people who never lit a candle without flint.
+
+Ask Drillmaster Ashfield about steel, Sister Almira about the Light, or Trailmaster Slate about the woods.���L'arcane ne frémit pas autour de vous, $N, et je ne prétendrai pas le contraire. Ce n'est pas une insulte. La moitié de ce camp tient debout grâce à des gens qui n'ont jamais allumé une bougie sans silex.
+
+Parlez d'acier au maître d'exercice Ashfield, de la Lumière à sœur Almira, ou des bois au maître des pistes Slate.���Магия не оживает рядом с вами, $N, и я не стану притворяться. Это не обида. Половина лагеря стоит благодаря людям, которые не зажгли ни одной свечи без кремня.
+
+О стали спросите мастера муштры Эшфилда, о Свете — сестру Альмиру, а о лесах — мастера троп Слейта.
+�>Serah Wren - Why Briarwatch�Thalric asked Oakenshire for ten masons and got four masons and me. I warm the mortar when the nights freeze, and I light the ditches when something howls too close.
+
+Mostly, though, I am here for people like you. Young mages walk out of that gate certain of themselves. I would like them to walk back in as well.  *�I have another question. <(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Thalric hat Oakenshire um zehn Maurer gebeten und vier Maurer und mich bekommen. Ich wärme den Mörtel, wenn die Nächte frieren, und erleuchte die Gräben, wenn etwas zu nah heult.
+
+Vor allem aber bin ich wegen Leuten wie Euch hier. Junge Magier gehen voller Gewissheit durch dieses Tor hinaus. Ich möchte, dass sie auch wieder hereinkommen.���Thalric asked Oakenshire for ten masons and got four masons and me. I warm the mortar when the nights freeze, and I light the ditches when something howls too close.
+
+Mostly, though, I am here for people like you. Young mages walk out of that gate certain of themselves. I would like them to walk back in as well.���Thalric a demandé dix maçons à Oakenshire. Il a reçu quatre maçons, et moi. Je réchauffe le mortier quand les nuits gèlent, et j'éclaire les fossés quand quelque chose hurle trop près.
+
+Mais je suis surtout là pour les gens comme vous. Les jeunes mages franchissent cette porte sûrs d'eux. J'aimerais qu'ils la repassent aussi dans l'autre sens.���Талрик просил у Океншира десять каменщиков, а получил четверых и меня. Я грею раствор морозными ночами и освещаю рвы, когда кто-то воет слишком близко.
+
+Но главное — я здесь ради таких, как вы. Молодые маги выходят из ворот, уверенные в себе. Я хочу, чтобы они ещё и возвращались.
+�?Serah Wren - Advice�Distance, $N. Every wolf you see before it sees you is a wolf you can finish before it reaches you.
+
+Watch your mana as you would watch a lamp in a storm. Sit down and drink before it runs dry, not after. And if three things come at you at once, there is no shame in walking away from two of them.  *�I have another question. <�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Abstand, $N. Jeder Wolf, den Ihr seht, bevor er Euch sieht, ist ein Wolf, den Ihr erledigen könnt, bevor er Euch erreicht.
+
+Behaltet Euer Mana im Auge wie eine Lampe im Sturm. Setzt Euch und trinkt, bevor es versiegt, nicht danach. Und wenn drei Gegner auf einmal kommen, ist es keine Schande, zweien davon aus dem Weg zu gehen.���Distance, $N. Every wolf you see before it sees you is a wolf you can finish before it reaches you.
+
+Watch your mana as you would watch a lamp in a storm. Sit down and drink before it runs dry, not after. And if three things come at you at once, there is no shame in walking away from two of them.���La distance, $N. Chaque loup que vous voyez avant qu'il ne vous voie est un loup que vous pouvez abattre avant qu'il ne vous atteigne.
+
+Veillez sur votre mana comme sur une lampe dans la tempête. Asseyez-vous et buvez avant qu'il ne s'épuise, pas après. Et si trois ennemis viennent à la fois, il n'y a aucune honte à en éviter deux.���Расстояние, $N. Каждый волк, которого вы заметили первым, — это волк, с которым можно покончить прежде, чем он добежит.
+
+Следите за маной, как за лампой в бурю. Садитесь и пейте до того, как она иссякнет, а не после. А если враги идут втроём, не стыдно уйти от двоих.
+�@Coren Ashfield - Class Gossip�Feet apart. Shoulders down. Better.
+
+Baldric teaches you why a warrior fights, $N. I teach you how to still be standing when it is over. I have drilled farmhands into guards on this very patch of mud, so do not tell me it cannot be done. *�Drill me, I am ready.(� Drillt mich, ich bin bereit.�Drill me, I am ready.�($Entraînez-moi, je ne reculerai pas.�>:Начинайте муштру, я не отступлю.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�%Any advice for a warrior on the road? C�40Habt Ihr einen Rat für Krieger auf der Straße?�)%Any advice for a warrior on the road?�*&Un conseil pour un guerrier en route ?�=9Что посоветуете воину в дороге?*�What brings you to Briarwatch? B�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?0���Füße auseinander. Schultern runter. Besser.
+
+Baldric lehrt Euch, wofür ein Krieger kämpft, $N. Ich lehre Euch, am Ende noch zu stehen. Ich habe auf genau diesem Stück Schlamm aus Knechten Wachen gemacht, also erzählt mir nicht, es ginge nicht.���Feet apart. Shoulders down. Better.
+
+Baldric teaches you why a warrior fights, $N. I teach you how to still be standing when it is over. I have drilled farmhands into guards on this very patch of mud, so do not tell me it cannot be done.���Pieds écartés. Épaules basses. Mieux.
+
+Baldric vous apprend pourquoi un guerrier se bat, $N. Moi, je vous apprends à être encore debout à la fin. Sur ce même carré de boue, j'ai fait de valets de ferme des gardes, alors ne me dites pas que c'est impossible.���Ноги шире. Плечи вниз. Уже лучше.
+
+Балдрик учит, ради чего сражается воин, $N. Я учу, как после этого устоять на ногах. На этом самом клочке грязи я делал из батраков стражников, так что не говорите мне, что это невозможно.
+�A%Coren Ashfield - Other Classes Gossip�You hold yourself well enough, $N, but you were not made for my drill. I would only ruin what somebody else has taught you.
+
+Battlemage Wren handles sparks, Sister Almira handles prayers, Slate handles anything that sneaks. And if you hear whispering behind the crates, that is only Marr and his books. *�What brings you to Briarwatch? B�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?���Ihr haltet Euch ordentlich, $N, aber für meinen Drill seid Ihr nicht gemacht. Ich würde nur verderben, was Euch ein anderer beigebracht hat.
+
+Kampfmagierin Wren ist für Funken zuständig, Schwester Almira für Gebete, Slate für alles, was schleicht. Und wenn Ihr hinter den Kisten Geflüster hört, sind das nur Marr und seine Bücher.���You hold yourself well enough, $N, but you were not made for my drill. I would only ruin what somebody else has taught you.
+
+Battlemage Wren handles sparks, Sister Almira handles prayers, Slate handles anything that sneaks. And if you hear whispering behind the crates, that is only Marr and his books.���Vous vous tenez plutôt bien, $N, mais vous n'êtes pas fait pour mon exercice. Je ne ferais que gâcher ce qu'un autre vous a appris.
+
+La mage de bataille Wren s'occupe des étincelles, sœur Almira des prières, Slate de tout ce qui se faufile. Et si vous entendez chuchoter derrière les caisses, ce n'est que Marr et ses livres.���Держитесь вы неплохо, $N, но моя муштра не для вас. Я только испорчу то, чему вас научили другие.
+
+Боевой маг Рен отвечает за искры, сестра Альмира — за молитвы, Слейт — за всё, что крадётся. А если услышите шёпот за ящиками, это всего лишь Марр со своими книгами.
+�BCoren Ashfield - Why Briarwatch�Palisades. Foreman Stonehammer builds them, and I make sure somebody knows how to stand behind them.
+
+The raiders burned the old cottages because nobody in the March had learned to hold a line. That will not happen a second time. Not while I have a voice left to shout with.  *�I have another question. @(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Palisaden. Vorarbeiter Steinhammer baut sie, und ich sorge dafür, dass jemand weiß, wie man dahintersteht.
+
+Die Räuber konnten die alten Hütten niederbrennen, weil in der Marsch niemand gelernt hatte, eine Linie zu halten. Ein zweites Mal passiert das nicht. Nicht, solange ich noch eine Stimme zum Brüllen habe.���Palisades. Foreman Stonehammer builds them, and I make sure somebody knows how to stand behind them.
+
+The raiders burned the old cottages because nobody in the March had learned to hold a line. That will not happen a second time. Not while I have a voice left to shout with.���Les palissades. Le contremaître Marteau-de-Pierre les construit, et moi, je veille à ce que quelqu'un sache se tenir derrière.
+
+Les pillards ont brûlé les vieilles chaumières parce que personne, dans la Marche, n'avait appris à tenir une ligne. Cela n'arrivera pas deux fois. Pas tant qu'il me restera de la voix pour crier.���Частоколы. Мастер Каменный Молот их ставит, а я слежу, чтобы кто-то умел за ними стоять.
+
+Налётчики сожгли старые дома, потому что в этих краях никто не умел держать строй. Второй раз такого не будет. Пока у меня есть голос, чтобы орать.
+�CCoren Ashfield - Advice�Three things, $N. Keep the enemy in front of you, because nobody parries with their back. Mend your gear before it breaks, not after. And eat something between fights.
+
+I have buried brave people who forgot the third one.  *�I have another question. @�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Drei Dinge, $N. Haltet den Feind vor Euch, denn mit dem Rücken pariert niemand. Bessert Eure Ausrüstung aus, bevor sie bricht, nicht danach. Und esst etwas zwischen den Kämpfen.
+
+Ich habe tapfere Leute begraben, die das Dritte vergessen haben.���Three things, $N. Keep the enemy in front of you, because nobody parries with their back. Mend your gear before it breaks, not after. And eat something between fights.
+
+I have buried brave people who forgot the third one.���Trois choses, $N. Gardez l'ennemi devant vous, car personne ne pare avec le dos. Réparez votre équipement avant qu'il ne casse, pas après. Et mangez quelque chose entre les combats.
+
+J'ai enterré des braves qui avaient oublié la troisième.���Три вещи, $N. Держите врага перед собой: спиной ещё никто не парировал. Чините снаряжение до того, как оно сломается, а не после. И ешьте между боями.
+
+Я хоронил храбрецов, которые забыли про третье.
+�DAlmira Deene - Class Gossip�Come closer, $N, and rest your feet. You have carried the Light a long way down that road, and it has not dimmed.
+
+There is more to learn than how to mend a wound. Shall we continue? *�Guide me further in the Light.(� Führt mich weiter im Licht.�"Guide me further in the Light.�*&Guidez-moi plus loin dans la Lumière.�51Ведите меня дальше к Свету.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�$Any advice for a cleric on the road? G�51Habt Ihr einen Rat für Kleriker auf der Straße?�($Any advice for a cleric on the road?�'#Un conseil pour un clerc en route ?�A=Что посоветуете клирику в дороге?*�What brings you to Briarwatch? F�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?0���Kommt näher, $N, und ruht Eure Füße aus. Ihr habt das Licht ein gutes Stück diese Straße hinuntergetragen, und es ist nicht schwächer geworden.
+
+Es gibt mehr zu lernen, als eine Wunde zu schließen. Wollen wir fortfahren?���Come closer, $N, and rest your feet. You have carried the Light a long way down that road, and it has not dimmed.
+
+There is more to learn than how to mend a wound. Shall we continue?���Approchez, $N, et reposez vos pieds. Vous avez porté la Lumière loin sur cette route, et elle n'a pas faibli.
+
+Il y a plus à apprendre que de refermer une plaie. Voulez-vous continuer ?���Подойдите ближе, $N, и дайте ногам отдых. Вы далеко пронесли Свет по этой дороге, и он не померк.
+
+Учиться можно не только тому, как затянуть рану. Продолжим?
+�E#Almira Deene - Other Classes Gossip�The Light has not called you to its service, $N, but it shines on you all the same. If you are hurt, sit down. If you are troubled, sit down as well.
+
+For lessons you will want someone else. Battlemage Wren, Drillmaster Ashfield and Trailmaster Slate all teach within shouting distance. You will certainly hear Coren. *�What brings you to Briarwatch? F�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?���Das Licht hat Euch nicht in seinen Dienst gerufen, $N, aber es scheint trotzdem auf Euch. Seid Ihr verletzt, so setzt Euch. Habt Ihr Sorgen, setzt Euch ebenso.
+
+Für Lektionen braucht Ihr jemand anderen. Kampfmagierin Wren, Exerziermeister Ashfield und Fährtenmeister Slate lehren alle in Rufweite. Coren werdet Ihr gewiss hören.���The Light has not called you to its service, $N, but it shines on you all the same. If you are hurt, sit down. If you are troubled, sit down as well.
+
+For lessons you will want someone else. Battlemage Wren, Drillmaster Ashfield and Trailmaster Slate all teach within shouting distance. You will certainly hear Coren.���La Lumière ne vous a pas appelé à son service, $N, mais elle brille sur vous malgré tout. Si vous êtes blessé, asseyez-vous. Si vous avez des soucis, asseyez-vous aussi.
+
+Pour les leçons, il vous faut quelqu'un d'autre. La mage de bataille Wren, le maître d'exercice Ashfield et le maître des pistes Slate enseignent tous à portée de voix. Coren, vous l'entendrez à coup sûr.���Свет не призвал вас на службу, $N, но он светит и вам. Если вы ранены, присядьте. Если вам тревожно, присядьте тоже.
+
+А за уроками вам к другим. Боевой маг Рен, мастер муштры Эшфилд и мастер троп Слейт учат неподалёку. Корена вы точно услышите.
+�FAlmira Deene - Why Briarwatch�Hands that build also bleed, $N. Every beam in this camp has cost somebody a finger's width of skin, and I have bandaged most of it.
+
+I could have stayed in Oakenshire, where there is a roof. But the Light is not a hearth to sit beside. It is a lantern, and lanterns belong where it is dark.  *�I have another question. D(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Hände, die bauen, bluten auch, $N. Jeder Balken in diesem Lager hat jemanden ein Stück Haut gekostet, und das meiste davon habe ich verbunden.
+
+Ich hätte in Oakenshire bleiben können, dort gibt es ein Dach. Doch das Licht ist kein Herd, an dem man sitzt. Es ist eine Laterne, und Laternen gehören dorthin, wo es dunkel ist.���Hands that build also bleed, $N. Every beam in this camp has cost somebody a finger's width of skin, and I have bandaged most of it.
+
+I could have stayed in Oakenshire, where there is a roof. But the Light is not a hearth to sit beside. It is a lantern, and lanterns belong where it is dark.���Les mains qui bâtissent saignent aussi, $N. Chaque poutre de ce camp a coûté un bout de peau à quelqu'un, et j'en ai pansé la plus grande part.
+
+J'aurais pu rester à Oakenshire, où il y a un toit. Mais la Lumière n'est pas un foyer près duquel on s'assied. C'est une lanterne, et les lanternes ont leur place là où il fait sombre.���Руки, которые строят, тоже кровоточат, $N. Каждая балка в лагере стоила кому-то лоскута кожи, и почти всё это перевязывала я.
+
+Я могла остаться в Океншире, там есть крыша. Но Свет — не очаг, у которого сидят. Это фонарь, а место фонаря там, где темно.
+�GAlmira Deene - Advice�Tend to yourself first, $N. It sounds selfish, but a healer who falls takes everyone else along.
+
+Do not walk alone if you can help it. The road lends you companions, so greet them, and mend them when they need it. Most of them will stand in front of you gladly after that.  *�I have another question. D�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Sorgt zuerst für Euch selbst, $N. Das klingt eigennützig, doch wer heilt und fällt, reißt alle anderen mit.
+
+Geht nicht allein, wenn es sich vermeiden lässt. Die Straße leiht Euch Gefährten, also grüßt sie und heilt sie, wenn es nötig ist. Danach stellen sich die meisten gern vor Euch.���Tend to yourself first, $N. It sounds selfish, but a healer who falls takes everyone else along.
+
+Do not walk alone if you can help it. The road lends you companions, so greet them, and mend them when they need it. Most of them will stand in front of you gladly after that.���Prenez d'abord soin de vous, $N. Cela paraît égoïste, mais un guérisseur qui tombe entraîne tous les autres.
+
+Ne marchez pas seul si vous pouvez l'éviter. La route vous prête des compagnons : saluez-les, et soignez-les quand il le faut. Ensuite, la plupart se tiendront volontiers devant vous.���Сначала позаботьтесь о себе, $N. Звучит себялюбиво, но упавший целитель тянет за собой всех.
+
+Не ходите в одиночку, если можно иначе. Дорога одалживает вам спутников: приветствуйте их и лечите, когда нужно. После этого почти каждый охотно встанет впереди вас.
+�HVeslin Marr - Class Gossip�Lower your voice, $N. To the workers I am a harmless old man with damp books, and I should like to remain one.
+
+Malrik wrote to me about you. He is sparing with praise, so I kept the letter. Open the grey volume, the one without a title, and let us see how far you have come. *�"Show me what the grey volume says.(�,(Zeigt mir, was in dem grauen Band steht.�&"Show me what the grey volume says.�*&Montrez-moi ce que dit le volume gris.�EAПокажите, что написано в сером томе.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*� How do I keep my studies hidden? K�*&Wie halte ich meine Studien verborgen?�$ How do I keep my studies hidden?�*&Comment garder mes études secrètes ?�;7Как мне скрывать свои занятия?*�What brings you to Briarwatch? J�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?0���Sprecht leiser, $N. Für die Arbeiter bin ich ein harmloser alter Mann mit feuchten Büchern, und das möchte ich gern bleiben.
+
+Malrik hat mir von Euch geschrieben. Er lobt selten, darum habe ich den Brief aufgehoben. Schlagt den grauen Band auf, den ohne Titel, und lasst uns sehen, wie weit Ihr gekommen seid.���Lower your voice, $N. To the workers I am a harmless old man with damp books, and I should like to remain one.
+
+Malrik wrote to me about you. He is sparing with praise, so I kept the letter. Open the grey volume, the one without a title, and let us see how far you have come.���Baissez la voix, $N. Pour les ouvriers, je suis un vieil homme inoffensif avec des livres humides, et j'aimerais le rester.
+
+Malrik m'a écrit à votre sujet. Il est avare de compliments, alors j'ai gardé la lettre. Ouvrez le volume gris, celui sans titre, et voyons où vous en êtes.���Говорите тише, $N. Для рабочих я безобидный старик с отсыревшими книгами и хотел бы им остаться.
+
+Малрик писал мне о вас. Он скуп на похвалу, поэтому письмо я сохранил. Откройте серый том, тот, что без названия, и посмотрим, далеко ли вы продвинулись.
+�I"Veslin Marr - Other Classes Gossip�Hm? Oh. Old land registers, $N. Who owned which bog, and which cousin sued him for it. Dreadfully dull.
+
+If it is lessons you want, try the loud fellow with the sword, or the lady with the sparks. There is nothing here for you. Nothing at all. Do mind the shadow on your way out. *�What brings you to Briarwatch? J�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?���Hm? Ach so. Alte Grundbücher, $N. Wem welcher Sumpf gehörte und welcher Vetter ihn deshalb verklagt hat. Entsetzlich langweilig.
+
+Wenn Ihr Lektionen sucht, versucht es bei dem lauten Kerl mit dem Schwert oder bei der Dame mit den Funken. Hier gibt es nichts für Euch. Gar nichts. Und achtet beim Gehen auf den Schatten.���Hm? Oh. Old land registers, $N. Who owned which bog, and which cousin sued him for it. Dreadfully dull.
+
+If it is lessons you want, try the loud fellow with the sword, or the lady with the sparks. There is nothing here for you. Nothing at all. Do mind the shadow on your way out.���Hm ? Ah. De vieux registres fonciers, $N. À qui appartenait quel marais, et quel cousin l'a traîné en justice pour cela. Affreusement ennuyeux.
+
+Si vous cherchez des leçons, voyez le gaillard bruyant à l'épée, ou la dame aux étincelles. Il n'y a rien ici pour vous. Rien du tout. Et prenez garde à l'ombre en partant.���Хм? Ах, это. Старые земельные книги, $N. Кому принадлежало какое болото и какой кузен с ним из-за этого судился. Ужасная скука.
+
+Если вам нужны уроки, обратитесь к тому громкому с мечом или к даме с искрами. Здесь для вас ничего нет. Совсем ничего. И осторожнее с тенью, когда будете уходить.
+�JVeslin Marr - Why Briarwatch�The air, officially. My physician recommends marshland.
+
+Unofficially, people died here in a hurry, and hurried places keep their echoes. I write them down before Thalric builds a storehouse on top of them. He has never asked what I am writing. I think he suspects poetry.  *�I have another question. H(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Die Luft, offiziell. Mein Arzt empfiehlt Marschland.
+
+Inoffiziell sind hier Menschen in Eile gestorben, und solche Orte behalten ihr Echo. Ich schreibe es auf, bevor Thalric ein Lagerhaus darüberbaut. Er hat nie gefragt, was ich da schreibe. Ich glaube, er hält es für Gedichte.���The air, officially. My physician recommends marshland.
+
+Unofficially, people died here in a hurry, and hurried places keep their echoes. I write them down before Thalric builds a storehouse on top of them. He has never asked what I am writing. I think he suspects poetry.���L'air, officiellement. Mon médecin recommande les marais.
+
+Officieusement, des gens sont morts ici dans la hâte, et de tels lieux gardent leurs échos. Je les note avant que Thalric ne bâtisse un entrepôt par-dessus. Il ne m'a jamais demandé ce que j'écris. Je crois qu'il soupçonne de la poésie.���Официально — воздух. Мой лекарь советует болотистую местность.
+
+Неофициально — здесь умирали второпях, а такие места хранят эхо. Я записываю его, пока Талрик не построил сверху склад. Он ни разу не спросил, что я пишу. Кажется, он подозревает стихи.
+�KVeslin Marr - Advice�By being useful, $N. Nobody reaches for a torch when the wolves have stopped coming, and few ask why they stopped.
+
+Let your curses do the work and let time do the rest. Patience is the one art we have that looks innocent. And never leave a duskling unattended near the kitchens. Do not ask.  *�I have another question. H�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Indem Ihr nützlich seid, $N. Niemand greift zur Fackel, wenn die Wölfe ausbleiben, und nur wenige fragen, warum sie ausbleiben.
+
+Lasst Eure Flüche arbeiten und die Zeit den Rest erledigen. Geduld ist die einzige unserer Künste, die unschuldig aussieht. Und lasst nie einen Dämmerling unbeaufsichtigt in der Nähe der Küche. Fragt nicht.���By being useful, $N. Nobody reaches for a torch when the wolves have stopped coming, and few ask why they stopped.
+
+Let your curses do the work and let time do the rest. Patience is the one art we have that looks innocent. And never leave a duskling unattended near the kitchens. Do not ask.���En vous rendant utile, $N. Personne n'attrape une torche quand les loups ont cessé de venir, et peu demandent pourquoi.
+
+Laissez vos malédictions travailler, et le temps faire le reste. La patience est le seul de nos arts qui ait l'air innocent. Et ne laissez jamais un crépusculin sans surveillance près des cuisines. Ne demandez pas.���Приносите пользу, $N. Никто не хватается за факел, если волки перестали приходить, и мало кто спрашивает почему.
+
+Пусть работают проклятия, а остальное сделает время. Терпение — единственное из наших искусств, которое выглядит невинно. И никогда не оставляйте сумрачного бесёнка без присмотра возле кухни. Не спрашивайте.
+�LJoren Slate - Class Gossip�There you are, $N. I counted your steps from the ditch to here. Thirty-one, and I should have heard none of them.
+
+Elira taught you to look. I will teach you to be overlooked. Got your blades with you? *�Teach me to move unseen.(�%!Lehrt mich, ungesehen zu bleiben.�Teach me to move unseen.�/+Apprenez-moi à me déplacer sans être vu.�B>Научите меня двигаться незаметно.*� I want to reset my talent points(�0,Ich möchte meine Talentpunkte zurücksetzen�$ I want to reset my talent points�/+Je veux réinitialiser mes points de talent�C?Я хочу сбросить свои очки талантов*�#Any advice for a scout on the road? O�40Habt Ihr einen Rat für Späher auf der Straße?�'#Any advice for a scout on the road?�,(Un conseil pour un éclaireur en route ?�GCЧто посоветуете разведчику в дороге?*�What brings you to Briarwatch? N�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?0���Da seid Ihr ja, $N. Ich habe Eure Schritte vom Graben bis hierher gezählt. Einunddreißig, und keinen davon hätte ich hören dürfen.
+
+Elira hat Euch gelehrt hinzusehen. Ich lehre Euch, übersehen zu werden. Habt Ihr Eure Klingen dabei?���There you are, $N. I counted your steps from the ditch to here. Thirty-one, and I should have heard none of them.
+
+Elira taught you to look. I will teach you to be overlooked. Got your blades with you?���Vous voilà, $N. J'ai compté vos pas depuis le fossé. Trente et un, et je n'aurais dû en entendre aucun.
+
+Elira vous a appris à regarder. Moi, je vous apprendrai à passer inaperçu. Vous avez vos lames ?���А вот и вы, $N. Я считал ваши шаги от самого рва. Тридцать один, и ни одного я не должен был услышать.
+
+Элира учила вас смотреть. Я научу оставаться незамеченным. Клинки при вас?
+�M"Joren Slate - Other Classes Gossip�You walk like someone who wants to be noticed, $N. Nothing wrong with that, but it is not my trade.
+
+If you like noise, Drillmaster Ashfield has plenty. Battlemage Wren and Sister Almira teach here as well. And if you want to know what moves in the woods, ask Mirelle Voss. She has better maps than I do. *�What brings you to Briarwatch? N�$ Was führt Euch nach Briarwatch?�"What brings you to Briarwatch?�-)Qu'est-ce qui vous amène à Briarwatch ?�95Что привело вас в Брайарвотч?���Ihr geht wie jemand, der bemerkt werden will, $N. Daran ist nichts verkehrt, aber mein Handwerk ist es nicht.
+
+Wenn Ihr Lärm mögt, hat Exerziermeister Ashfield reichlich davon. Auch Kampfmagierin Wren und Schwester Almira lehren hier. Und wenn Ihr wissen wollt, was sich im Wald bewegt, fragt Mirelle Voss. Sie hat bessere Karten als ich.���You walk like someone who wants to be noticed, $N. Nothing wrong with that, but it is not my trade.
+
+If you like noise, Drillmaster Ashfield has plenty. Battlemage Wren and Sister Almira teach here as well. And if you want to know what moves in the woods, ask Mirelle Voss. She has better maps than I do.���Vous marchez comme quelqu'un qui veut qu'on le remarque, $N. Il n'y a pas de mal à ça, mais ce n'est pas mon métier.
+
+Si vous aimez le bruit, le maître d'exercice Ashfield en a à revendre. La mage de bataille Wren et sœur Almira enseignent ici aussi. Et pour savoir ce qui bouge dans les bois, demandez à Mirelle Voss. Ses cartes sont meilleures que les miennes.���Вы ходите так, будто хотите, чтобы вас заметили, $N. Ничего дурного, но это не моё ремесло.
+
+Если любите шум, у мастера муштры Эшфилда его вдоволь. Боевой маг Рен и сестра Альмира тоже учат здесь. А если хотите знать, кто бродит в лесу, спросите Мирель Восс. Карты у неё лучше моих.
+�NJoren Slate - Why Briarwatch�The trees came first, the camp came after. I was already sleeping under that oak when Thalric's carts rolled in and scared off my supper.
+
+I stayed because somebody has to tell them which tracks are deer and which are not. Lately there are more of the second kind, and some of them wear boots.  *�I have another question. L(�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Erst waren die Bäume da, dann das Lager. Ich schlief schon unter der Eiche dort, als Thalrics Karren anrollten und mein Abendessen verscheuchten.
+
+Geblieben bin ich, weil ihnen jemand sagen muss, welche Spuren vom Hirsch stammen und welche nicht. In letzter Zeit gibt es mehr von der zweiten Sorte, und manche davon tragen Stiefel.���The trees came first, the camp came after. I was already sleeping under that oak when Thalric's carts rolled in and scared off my supper.
+
+I stayed because somebody has to tell them which tracks are deer and which are not. Lately there are more of the second kind, and some of them wear boots.���Les arbres étaient là d'abord, le camp est venu ensuite. Je dormais déjà sous ce chêne quand les chariots de Thalric sont arrivés et ont fait fuir mon souper.
+
+Je suis resté parce que quelqu'un doit leur dire quelles traces sont celles d'un cerf, et lesquelles ne le sont pas. Ces derniers temps, il y en a plus de la seconde sorte, et certaines portent des bottes.���Сначала были деревья, лагерь появился потом. Я уже спал под тем дубом, когда прикатили телеги Талрика и распугали мой ужин.
+
+Я остался, потому что кто-то должен говорить им, какие следы оленьи, а какие нет. В последнее время вторых всё больше, и некоторые из них в сапогах.
+�OJoren Slate - Advice�Pick your moment, $N. A fight you start from the shadows is half won, and a fight that finds you is half lost.
+
+Look behind the thing you want to stab. There is usually a second one. And when it goes wrong, run early. Late runners feed wolves.  *�I have another question. L�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Wählt Euren Moment, $N. Ein Kampf, den Ihr aus dem Schatten beginnt, ist halb gewonnen, und einer, der Euch findet, halb verloren.
+
+Seht hinter das, was Ihr erstechen wollt. Meist steht dort noch einer. Und wenn es schiefgeht, lauft früh. Wer spät läuft, füttert die Wölfe.���Pick your moment, $N. A fight you start from the shadows is half won, and a fight that finds you is half lost.
+
+Look behind the thing you want to stab. There is usually a second one. And when it goes wrong, run early. Late runners feed wolves.���Choisissez votre moment, $N. Un combat que vous engagez depuis l'ombre est à moitié gagné, et un combat qui vous trouve, à moitié perdu.
+
+Regardez derrière ce que vous voulez poignarder. Il y en a souvent un second. Et quand ça tourne mal, courez tôt. Ceux qui courent tard nourrissent les loups.���Выбирайте миг, $N. Бой, начатый из тени, наполовину выигран, а бой, который нашёл вас сам, наполовину проигран.
+
+Смотрите, кто стоит за тем, кого хотите заколоть. Обычно там есть второй. А если всё пошло не так, бегите сразу. Кто бежит поздно, кормит волков.
