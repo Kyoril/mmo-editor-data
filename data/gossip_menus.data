@@ -71,7 +71,7 @@ Aber ich führe meinen Hund an der Mauer entlang, wenn die Tore geschlossen sind
 
 But I walk my dog along the wall after the gates shut, and twice this month I have seen Master Tallow down at the Trading Basin with a lantern in his hand. Unlit. Who carries a lantern to the water at night and does not light it?
 �Haven - Ambrose Tallow - GossiplCandles, tapers, lamp oil. Beeswax for the chapel, tallow for the kitchen. A dark house is a poor house, $N. *�bThere is a manifest from a skiff on the river, Tallow. Every line is signed for by "the Chandler".(�zvEs gibt ein Verzeichnis aus einem Kahn auf dem Fluss, Tallow. Jede Zeile ist von »dem Kerzenzieher« gegengezeichnet.�fbThere is a manifest from a skiff on the river, Tallow. Every line is signed for by "the Chandler".��}Kerzen, Wachsstöcke, Lampenöl. Bienenwachs für die Kapelle, Talg für die Küche. Ein dunkles Haus ist ein armes Haus, $N.�plCandles, tapers, lamp oil. Beeswax for the chapel, tallow for the kitchen. A dark house is a poor house, $N.
-�  Rosalind Tull - Innkeeper GossipHWelcome in, $N. There is a bed, a fire and something hot if you want it. *�I'd like some food and drink.  ( �3/Ich hätte gerne etwas zu essen und zu trinken.�!I'd like some food and drink.�'#J'aimerais de quoi manger et boire.�95Я хотел бы купить еды и питья.0 �VRSeid willkommen, $N. Es gibt ein Bett, ein Feuer und etwas Warmes, wenn Ihr mögt.�LHWelcome in, $N. There is a bed, a fire and something hot if you want it.�EAEntrez donc, $N. Il y a un lit, un feu et de quoi vous restaurer.�rnЗаходите, $N. Есть постель, очаг и горячая еда, если пожелаете.
+�	  Rosalind Tull - Innkeeper GossipHWelcome in, $N. There is a bed, a fire and something hot if you want it. *�I'd like some food and drink.  ( �3/Ich hätte gerne etwas zu essen und zu trinken.�!I'd like some food and drink.�'#J'aimerais de quoi manger et boire.�95Я хотел бы купить еды и питья.*�+You look as if you were counting something. ��0,Ihr seht aus, als würdet Ihr etwas zählen.�/+You look as if you were counting something.�-)On dirait que vous comptez quelque chose.�B>Вы как будто что-то подсчитываете.*�What happened to the chimney? ��)%Was ist mit dem Schornstein passiert?�!What happened to the chimney?�)%Qu’est-il arrivé à la cheminée ?�.*Что случилось с трубой?0 �VRSeid willkommen, $N. Es gibt ein Bett, ein Feuer und etwas Warmes, wenn Ihr mögt.�LHWelcome in, $N. There is a bed, a fire and something hot if you want it.�EAEntrez donc, $N. Il y a un lit, un feu et de quoi vous restaurer.�rnЗаходите, $N. Есть постель, очаг и горячая еда, если пожелаете.
 �2Jory - ferry east landingFGrandad built this ferry, I just pull the rope. Over to the west bank? *m Take me across to the west bank.�Bringt mich ans Westufer.�$ Take me across to the west bank.�LHGroßvater hat diese Fähre gebaut, ich ziehe nur am Seil. Ans Westufer?�JFGrandad built this ferry, I just pull the rope. Over to the west bank?
 �3Old Tam - ferry west landing`Sit, if you can find a dry plank. The river tells it better than I do. Or shall I take you over? *l Take me across to the east bank.�Bringt mich ans Ostufer.�$ Take me across to the east bank.�{wSetzt Euch, wenn Ihr eine trockene Planke findet. Der Fluss erzählt es besser als ich. Oder soll ich Euch übersetzen?�d`Sit, if you can find a dry plank. The river tells it better than I do. Or shall I take you over?
 �!Bram Tollen - Gossip6So you are Elowen's new pair of hands. Mind the hooks. *�'Elowen sent me for the waxed sailcloth.(�84Elowen schickt mich wegen des gewachsten Segeltuchs.�+'Elowen sent me for the waxed sailcloth.�D@Ihr seid also Elowens neues Paar Hände. Vorsicht mit den Haken.�:6So you are Elowen's new pair of hands. Mind the hooks.
@@ -896,3 +896,391 @@ Somebody always comes too late, tired and with a broken wheel. So there is a whe
 Il y a toujours quelqu’un qui arrive trop tard, fatigué, avec une roue cassée. Alors il y a ici une charronne, un lit de paille et une lumière sous les arbres. Nous ne sommes rien de plus, $N. Une lumière pour ceux qui arrivent trop tard.���Потому что город по ночам спит, а дорога нет.
 
 Кто-нибудь всегда приходит слишком поздно, усталый и со сломанным колесом. Поэтому здесь есть колёсный мастер, соломенная постель и огонёк под деревьями. Вот и всё, что мы такое, $N. Огонёк для тех, кто опоздал.
+�~Old Harbin - GreetingEWelcome to Oakenshire!
+
+Grab a beer and let the day pass you by, aye? *�!Does everybody pay his beer here? �,(Bezahlt hier eigentlich jeder sein Bier?�%!Does everybody pay his beer here?�'#Tout le monde paie sa bière, ici ?�:6Здесь все платят за своё пиво?*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.�c_Willkommen in Oakenshire!
+
+Schnappt Euch ein Bier und lasst den Tag einfach vorüberziehen, ja?�IEWelcome to Oakenshire!
+
+Grab a beer and let the day pass you by, aye?�_[Bienvenue à Oakenshire !
+
+Prenez donc une bière et laissez la journée s'écouler, hein ?���Добро пожаловать в Океншир!
+
+Возьмите кружку пива — и пусть день идёт своим чередом, а?
+�Old Harbin - Eleven Beers�Sooner or later. I keep a slate, and at the end of the month I wipe it.
+
+One line I do not wipe. Eleven beers, Ewan Tarrow. He stood right where you stand and said he would settle up on the way back. That was eleven years ago.
+
+Bryn wants to scrub it off every spring. I tell her a man with an open tab has a reason to come home.  *�I have another question. ~�$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Früher oder später. Ich führe eine Tafel, und am Monatsende wische ich sie ab.
+
+Eine Zeile wische ich nicht ab. Elf Bier, Ewan Tarrow. Er stand genau da, wo Ihr jetzt steht, und sagte, er zahlt auf dem Rückweg. Das ist elf Jahre her.
+
+Bryn will sie jedes Frühjahr wegschrubben. Ich sage ihr dann: Wer noch eine offene Zeche hat, der hat einen Grund heimzukommen.���Sooner or later. I keep a slate, and at the end of the month I wipe it.
+
+One line I do not wipe. Eleven beers, Ewan Tarrow. He stood right where you stand and said he would settle up on the way back. That was eleven years ago.
+
+Bryn wants to scrub it off every spring. I tell her a man with an open tab has a reason to come home.���Tôt ou tard. Je tiens une ardoise, et à la fin du mois je l’efface.
+
+Il y a une ligne que je n’efface pas. Onze bières, Ewan Tarrow. Il était là où vous êtes, et il a dit qu’il paierait au retour. C’était il y a onze ans.
+
+Bryn veut la frotter chaque printemps. Je lui réponds qu’un homme qui a une ardoise a une raison de rentrer.���Рано или поздно. Я веду доску, а в конце месяца стираю.
+
+Одну строчку я не стираю. Одиннадцать кружек, Юэн Тэрроу. Он стоял ровно там, где вы сейчас, и сказал, что расплатится на обратном пути. Это было одиннадцать лет назад.
+
+Брин каждую весну хочет её отскоблить. А я ей говорю: у кого остался долг, у того есть причина вернуться.
+��Nessa Thrale - Greeting�Come closer to the fire, $N. It costs nothing, and Harbin has not noticed yet.
+
+I have woven every blanket in this house. If you sleep badly, it is the mattress.  *�Did you know Ewan Tarrow? ��!Habt Ihr Ewan Tarrow gekannt?�Did you know Ewan Tarrow?�!Avez-vous connu Ewan Tarrow ?�*&Вы знали Юэна Тэрроу?*�$What are the noises under the floor? ��1-Was sind das für Geräusche unter dem Boden?�($What are the noises under the floor?�,(Quels sont ces bruits sous le plancher ?�40Что это за звуки под полом?*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Kommt näher ans Feuer, $N. Es kostet nichts, und Harbin hat es noch nicht gemerkt.
+
+Ich habe jede Decke in diesem Haus gewebt. Wenn Ihr schlecht schlaft, liegt es an der Matratze.���Come closer to the fire, $N. It costs nothing, and Harbin has not noticed yet.
+
+I have woven every blanket in this house. If you sleep badly, it is the mattress.���Approchez du feu, $N. C’est gratuit, et Harbin ne l’a pas encore remarqué.
+
+J’ai tissé toutes les couvertures de cette maison. Si vous dormez mal, c’est le matelas.���Подсаживайтесь к огню, $N. Это даром, и Харбин ещё не заметил.
+
+Все одеяла в этом доме соткала я. Если плохо спится — виноват матрас.
+��Nessa Thrale - Ewan Tarrow�Both of them. Wat and Ewan, from the carter's yard. Wat counted the steps to the well. Ewan jumped off its roof with a bedsheet. My bedsheet.
+
+Later the Windwatch took him, and he had something better than a sheet. He sat here the last evening and told me the soup at the Crossroads was nearly as good as mine. Then four of them went up against the big bird, and one came down.
+
+His brother still drives a cart on the far side of the river. If you meet him, do not ask him about birds.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Alle beide. Wat und Ewan, vom Fuhrhof. Wat hat die Schritte zum Brunnen gezählt. Ewan ist mit einem Bettlaken vom Brunnendach gesprungen. Mit meinem Bettlaken.
+
+Später nahm ihn die Windwacht, und er hatte etwas Besseres als ein Laken. Am letzten Abend saß er hier und sagte, die Suppe am Kreuzweg sei fast so gut wie meine. Dann zogen vier von ihnen gegen den großen Vogel, und eine kam herunter.
+
+Sein Bruder fährt immer noch einen Karren drüben am anderen Ufer. Wenn Ihr ihn trefft, fragt ihn nicht nach Vögeln.���Both of them. Wat and Ewan, from the carter's yard. Wat counted the steps to the well. Ewan jumped off its roof with a bedsheet. My bedsheet.
+
+Later the Windwatch took him, and he had something better than a sheet. He sat here the last evening and told me the soup at the Crossroads was nearly as good as mine. Then four of them went up against the big bird, and one came down.
+
+His brother still drives a cart on the far side of the river. If you meet him, do not ask him about birds.���Tous les deux. Wat et Ewan, de la cour du charretier. Wat comptait les pas jusqu’au puits. Ewan sautait de son toit avec un drap. Mon drap.
+
+Plus tard, la garde des vents l’a pris, et il a eu mieux qu’un drap. Il s’est assis ici le dernier soir et m’a dit que la soupe de la Croisée était presque aussi bonne que la mienne. Puis ils sont montés à quatre contre le grand oiseau, et une seule est redescendue.
+
+Son frère conduit encore une charrette de l’autre côté de la rivière. Si vous le croisez, ne lui parlez pas d’oiseaux.���Обоих. Уота и Юэна, с возчицкого двора. Уот считал шаги до колодца. Юэн прыгал с колодезной крыши с простынёй. С моей простынёй.
+
+Потом его взяли хранители ветра, и у него появилось кое-что получше простыни. В последний вечер он сидел здесь и сказал, что суп на перекрёстке почти не хуже моего. А потом они вчетвером пошли на большую птицу, и вниз спустилась одна.
+
+Его брат до сих пор возит грузы на том берегу. Встретите его — не спрашивайте о птицах.
+��Nessa Thrale - The Cellar�Rats, says Harbin.
+
+I have lived with rats for sixty years, $N. They gnaw, they scratch, and on cold nights they sing a little. I never met one that pronounced its words so clearly.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Ratten, sagt Harbin.
+
+Ich lebe seit sechzig Jahren mit Ratten, $N. Sie nagen, sie kratzen, und in kalten Nächten singen sie ein bisschen. Aber mir ist noch keine begegnet, die so deutlich gesprochen hätte.���Rats, says Harbin.
+
+I have lived with rats for sixty years, $N. They gnaw, they scratch, and on cold nights they sing a little. I never met one that pronounced its words so clearly.���Des rats, dit Harbin.
+
+Je vis avec des rats depuis soixante ans, $N. Ils rongent, ils grattent, et les nuits froides ils chantent un peu. Je n’en ai jamais rencontré un qui articulait aussi bien.���Крысы, говорит Харбин.
+
+Я живу с крысами шестьдесят лет, $N. Они грызут, скребутся, а в холодные ночи немного поют. Но ни одной, которая бы так чётко выговаривала слова, я ещё не встречала.
+��Tamsel Birch - Greeting�Needles, ribbons, buttons, all sold. Now I sit until my feet forgive me.
+
+I walk Oakenshire, the Crossroads and Haven, and back again. Three inns, $N. Somebody has to compare them.  *�Which inn is the best? ��#Welches Gasthaus ist das beste?�Which inn is the best?�%!Quelle est la meilleure auberge ?�)%Какой трактир лучше?*�'Did you notice anything odd on the way? ��73Ist Euch unterwegs etwas Merkwürdiges aufgefallen?�+'Did you notice anything odd on the way?�=9Avez-vous remarqué quelque chose d’étrange en route ?�FBНичего странного в пути не заметили?*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Nadeln, Bänder, Knöpfe, alles verkauft. Jetzt sitze ich, bis meine Füße mir verzeihen.
+
+Ich gehe von Oakenshire zum Kreuzweg, nach Haven und wieder zurück. Drei Gasthäuser, $N. Irgendwer muss sie ja vergleichen.���Needles, ribbons, buttons, all sold. Now I sit until my feet forgive me.
+
+I walk Oakenshire, the Crossroads and Haven, and back again. Three inns, $N. Somebody has to compare them.���Aiguilles, rubans, boutons, tout est vendu. Maintenant je reste assise jusqu’à ce que mes pieds me pardonnent.
+
+Je vais d’Oakenshire à la Croisée, puis à Havre, et je reviens. Trois auberges, $N. Il faut bien que quelqu’un les compare.���Иголки, ленты, пуговицы — всё продано. Теперь сижу, пока ноги меня не простят.
+
+Я хожу из Океншира на перекрёсток, потом в Хейвен и обратно. Три трактира, $N. Кто-то же должен их сравнивать.
+�	�Tamsel Birch - Three Inns�Harbin has the beer. Marta has the soup. Rosalind has the beds.
+
+So the best inn stands somewhere in the river, right in the middle, and nobody has built it yet.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Harbin hat das Bier. Marta hat die Suppe. Rosalind hat die Betten.
+
+Das beste Gasthaus steht also irgendwo mitten im Fluss, und gebaut hat es noch keiner.���Harbin has the beer. Marta has the soup. Rosalind has the beds.
+
+So the best inn stands somewhere in the river, right in the middle, and nobody has built it yet.���Harbin a la bière. Marta a la soupe. Rosalind a les lits.
+
+La meilleure auberge se trouve donc quelque part au milieu de la rivière, et personne ne l’a encore construite.���У Харбина пиво. У Марты суп. У Розалинд постели.
+
+Значит, лучший трактир стоит где-то посреди реки, и его ещё никто не построил.
+��Tamsel Birch - The Same Name�One thing, since you ask. I hear the same name in all three.
+
+Here it is a line of chalk that nobody may wipe. At the Crossroads it is a chair that nobody may use. And in Haven the innkeeper counts her cider and is always one jug short, and she does not know that it is the same story.
+
+I sell buttons, $N. I do not meddle. But you look like somebody who does.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Eines, wenn Ihr schon fragt. Ich höre in allen dreien denselben Namen.
+
+Hier ist es ein Strich Kreide, den keiner wegwischen darf. Am Kreuzweg ist es ein Stuhl, auf dem keiner sitzen darf. Und in Haven zählt die Wirtin ihren Apfelwein, und immer fehlt ein Krug, und sie weiß nicht, dass es dieselbe Geschichte ist.
+
+Ich verkaufe Knöpfe, $N. Ich mische mich nicht ein. Aber Ihr seht aus, als würdet Ihr es tun.���One thing, since you ask. I hear the same name in all three.
+
+Here it is a line of chalk that nobody may wipe. At the Crossroads it is a chair that nobody may use. And in Haven the innkeeper counts her cider and is always one jug short, and she does not know that it is the same story.
+
+I sell buttons, $N. I do not meddle. But you look like somebody who does.���Une chose, puisque vous le demandez. J’entends le même nom dans les trois.
+
+Ici, c’est un trait de craie que personne n’a le droit d’effacer. À la Croisée, c’est une chaise où personne n’a le droit de s’asseoir. Et à Havre, l’aubergiste compte son cidre, il manque toujours une cruche, et elle ne sait pas que c’est la même histoire.
+
+Je vends des boutons, $N. Je ne me mêle de rien. Mais vous, vous avez l’air de quelqu’un qui s’en mêle.���Одно, раз уж спросили. Во всех трёх я слышу одно и то же имя.
+
+Здесь это меловая черта, которую никому нельзя стирать. На перекрёстке это стул, на который никому нельзя садиться. А в Хейвене хозяйка считает свой сидр, и всегда не хватает кувшина, и она не знает, что это всё та же история.
+
+Я торгую пуговицами, $N. Я не вмешиваюсь. Но вы похожи на того, кто вмешается.
+�
+�Marta Coldwell - GreetingrFour roads, one roof, one pot. Sit down, $N, whichever way you came.
+
+We are full of draught, but the soup is hot. *�I'd like some food and drink.  �3/Ich hätte gerne etwas zu essen und zu trinken.�!I'd like some food and drink.�'#J'aimerais de quoi manger et boire.�95Я хотел бы купить еды и питья.*�.Why does nobody sit in that chair by the fire? ��40Warum sitzt niemand auf dem Stuhl dort am Feuer?�2.Why does nobody sit in that chair by the fire?�C?Pourquoi personne ne s’assied sur cette chaise près du feu ?�QMПочему никто не садится на тот стул у огня?*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.�{Vier Straßen, ein Dach, ein Topf. Setzt Euch, $N, woher Ihr auch kommt.
+
+Es zieht hier überall, aber die Suppe ist heiß.�vrFour roads, one roof, one pot. Sit down, $N, whichever way you came.
+
+We are full of draught, but the soup is hot.���Quatre routes, un toit, une marmite. Asseyez-vous, $N, d’où que vous veniez.
+
+Il y a des courants d’air partout, mais la soupe est chaude.���Четыре дороги, одна крыша, один котёл. Садитесь, $N, откуда бы вы ни пришли.
+
+Сквозит отовсюду, зато суп горячий.
+��&Marta Coldwell - The Chair by the Fire�Because it is taken.
+
+A young man from the Windwatch ate his soup there, eleven years ago, and was called away before he had finished. Keep my place warm, he said, I am back before it is cold.
+
+I kept the bowl for a week. The chair I still keep. His brother pays for it in silence and the odd turnip. Ask him yourself, he is sitting next to it. He always is.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Weil er besetzt ist.
+
+Ein junger Mann von der Windwacht hat dort seine Suppe gegessen, vor elf Jahren, und wurde weggerufen, ehe er fertig war. Haltet mir den Platz warm, hat er gesagt, ich bin zurück, bevor sie kalt ist.
+
+Die Schale habe ich eine Woche aufgehoben. Den Stuhl hebe ich immer noch auf. Sein Bruder zahlt dafür, mit Schweigen und ab und zu einer Rübe. Fragt ihn selbst, er sitzt daneben. Wie immer.���Because it is taken.
+
+A young man from the Windwatch ate his soup there, eleven years ago, and was called away before he had finished. Keep my place warm, he said, I am back before it is cold.
+
+I kept the bowl for a week. The chair I still keep. His brother pays for it in silence and the odd turnip. Ask him yourself, he is sitting next to it. He always is.���Parce qu’elle est prise.
+
+Un jeune homme de la garde des vents y mangeait sa soupe, il y a onze ans, quand on l’a appelé avant qu’il ait fini. Gardez-moi la place au chaud, a-t-il dit, je reviens avant qu’elle refroidisse.
+
+J’ai gardé le bol une semaine. La chaise, je la garde toujours. Son frère la paie en silence, et parfois en navets. Demandez-lui, il est assis à côté. Comme toujours.���Потому что он занят.
+
+Одиннадцать лет назад там ел суп молодой человек из хранителей ветра, и его позвали, прежде чем он доел. Погрейте мне место, сказал он, вернусь, пока не остыло.
+
+Миску я хранила неделю. Стул храню до сих пор. Его брат платит за него молчанием и изредка репой. Спросите его сами, он сидит рядом. Как всегда.
+��Wat Tarrow - Greeting�That chair is taken, $N. This one too, but I do not mind company.
+
+Turnips to the Crossroads, cider to Haven, nails back again. If it fits on a cart and does not bite, I have driven it down this road.  *�Who are you waiting for? ��Auf wen wartet Ihr?�Who are you waiting for?�Qui attendez-vous ?�Кого вы ждёте?*�*In Haven a jug of cider is always missing. ��,(In Haven fehlt immer ein Krug Apfelwein.�.*In Haven a jug of cider is always missing.�51À Havre, il manque toujours une cruche de cidre.�OKВ Хейвене вечно не хватает кувшина сидра.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Der Stuhl da ist besetzt, $N. Dieser hier auch, aber gegen Gesellschaft habe ich nichts.
+
+Rüben zum Kreuzweg, Apfelwein nach Haven, Nägel zurück. Was auf einen Karren passt und nicht beißt, habe ich diese Straße schon hinuntergefahren.���That chair is taken, $N. This one too, but I do not mind company.
+
+Turnips to the Crossroads, cider to Haven, nails back again. If it fits on a cart and does not bite, I have driven it down this road.���Cette chaise est prise, $N. Celle-ci aussi, mais je ne refuse pas la compagnie.
+
+Des navets à la Croisée, du cidre à Havre, des clous au retour. Si ça tient sur une charrette et que ça ne mord pas, je l’ai déjà conduit sur cette route.���Тот стул занят, $N. Этот тоже, но компании я рад.
+
+Репу на перекрёсток, сидр в Хейвен, обратно гвозди. Всё, что влезает на телегу и не кусается, я по этой дороге уже возил.
+��Wat Tarrow - The Brother�Nobody. I know how to count, $N. Four went up, one came down, and it was not Ewan.
+
+She came here afterwards, the one who came down. She sat where you are standing and did not say a word until the fire was out. Then she said she had built something for him, and that it had never been flown.
+
+I am not waiting. I am only sitting. You can do that a long time without calling it anything else.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Auf niemanden. Ich kann zählen, $N. Vier gingen hinauf, eine kam herunter, und es war nicht Ewan.
+
+Sie war danach hier, die eine. Sie saß da, wo Ihr steht, und sagte kein Wort, bis das Feuer aus war. Dann sagte sie, sie habe etwas für ihn gebaut, und es sei nie geflogen.
+
+Ich warte nicht. Ich sitze nur. Das kann man lange tun, ohne es anders zu nennen.���Nobody. I know how to count, $N. Four went up, one came down, and it was not Ewan.
+
+She came here afterwards, the one who came down. She sat where you are standing and did not say a word until the fire was out. Then she said she had built something for him, and that it had never been flown.
+
+I am not waiting. I am only sitting. You can do that a long time without calling it anything else.���Personne. Je sais compter, $N. Quatre sont montés, une est redescendue, et ce n’était pas Ewan.
+
+Elle est passée ici, après, celle qui est redescendue. Elle s’est assise là où vous êtes et n’a pas dit un mot avant que le feu soit éteint. Puis elle a dit qu’elle avait construit quelque chose pour lui, et que ça n’avait jamais volé.
+
+Je n’attends pas. Je suis assis, c’est tout. On peut faire ça longtemps sans lui donner un autre nom.���Никого. Считать я умею, $N. Четверо поднялись, одна спустилась, и это был не Юэн.
+
+Она потом была здесь, та, что спустилась. Сидела там, где вы стоите, и не сказала ни слова, пока огонь не погас. А потом сказала, что построила для него кое-что и что оно так и не полетело.
+
+Я не жду. Я просто сижу. Так можно долго сидеть и никак иначе это не называть.
+��Wat Tarrow - The Jug�Ah.
+
+Ewan drank nothing but Wainbrook cider. So when I load the cask, one jug stays here, by his chair. It stands there until the next cask comes. Then I pour it on the road, where he would have flown over it.
+
+Rosalind thinks I drink it. That is all right. It is easier to be a thief than to explain it.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Ah.
+
+Ewan trank nichts anderes als den Apfelwein von Wainbrook. Wenn ich also das Fass lade, bleibt ein Krug hier, bei seinem Stuhl. Da steht er, bis das nächste Fass kommt. Dann gieße ich ihn auf die Straße, da, wo er drübergeflogen wäre.
+
+Rosalind glaubt, ich trinke ihn. Das ist schon recht. Dieb zu sein ist leichter, als es zu erklären.���Ah.
+
+Ewan drank nothing but Wainbrook cider. So when I load the cask, one jug stays here, by his chair. It stands there until the next cask comes. Then I pour it on the road, where he would have flown over it.
+
+Rosalind thinks I drink it. That is all right. It is easier to be a thief than to explain it.���Ah.
+
+Ewan ne buvait que le cidre des Wainbrook. Alors, quand je charge le tonneau, une cruche reste ici, près de sa chaise. Elle y reste jusqu’au tonneau suivant. Puis je la verse sur la route, là où il serait passé en volant.
+
+Rosalind croit que je la bois. C’est très bien ainsi. Il est plus facile d’être un voleur que d’expliquer.���А.
+
+Юэн не пил ничего, кроме сидра Wainbrook. Поэтому, когда я гружу бочку, один кувшин остаётся здесь, у его стула. Стоит до следующей бочки. А потом я выливаю его на дорогу, там, где он бы над ней пролетел.
+
+Розалинд думает, что я его выпиваю. Ну и ладно. Быть вором проще, чем объяснять.
+�
+�Osk Fennimore - Greeting�Careful with the bread, $N, that is the High Ridge. And this puddle is the river.
+
+I am drawing the valley. I have been at it for three years. The valley does not hold still.  *�What is so hard about a map? ��%!Was ist an einer Karte so schwer?� What is so hard about a map?�2.Qu’y a-t-il de si difficile dans une carte ?�73Что такого сложного в карте?*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Vorsicht mit dem Brot, $N, das ist der Hohe Kamm. Und die Pfütze hier ist der Fluss.
+
+Ich zeichne das Tal. Seit drei Jahren. Das Tal hält nicht still.���Careful with the bread, $N, that is the High Ridge. And this puddle is the river.
+
+I am drawing the valley. I have been at it for three years. The valley does not hold still.���Attention au pain, $N, c’est la haute crête. Et cette flaque, c’est la rivière.
+
+Je dessine la vallée. J’y travaille depuis trois ans. La vallée ne tient pas en place.���Осторожно с хлебом, $N, это высокий гребень. А эта лужа — река.
+
+Я рисую карту долины. Уже три года. Долина не стоит на месте.
+��Osk Fennimore - The Map�The people. I ask a farmer where the road goes, and he says: to my cousin.
+
+And every old harbour chart shows ships where I see cows. I asked in Haven about it. They told me the charts were upside down.
+
+So I leave a white patch, and write on it: ask again.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Die Leute. Ich frage einen Bauern, wohin die Straße führt, und er sagt: zu meinem Vetter.
+
+Und auf jeder alten Hafenkarte sind Schiffe, wo ich Kühe sehe. Ich habe in Haven danach gefragt. Man sagte mir, ich hielte die Karten verkehrt herum.
+
+Also lasse ich einen weißen Fleck und schreibe darauf: noch einmal fragen.���The people. I ask a farmer where the road goes, and he says: to my cousin.
+
+And every old harbour chart shows ships where I see cows. I asked in Haven about it. They told me the charts were upside down.
+
+So I leave a white patch, and write on it: ask again.���Les gens. Je demande à un fermier où mène la route, et il répond : chez mon cousin.
+
+Et toutes les vieilles cartes du port montrent des bateaux là où je vois des vaches. J’ai posé la question à Havre. On m’a dit que je tenais les cartes à l’envers.
+
+Alors je laisse une tache blanche, et j’écris dessus : redemander.���Люди. Спрашиваю крестьянина, куда ведёт дорога, а он говорит: к моему двоюродному брату.
+
+И на каждой старой портовой карте корабли там, где я вижу коров. Я спросил об этом в Хейвене. Мне сказали, что я держу карты вверх ногами.
+
+Поэтому я оставляю белое пятно и пишу на нём: спросить ещё раз.
+��Rosalind Tull - One Jug Short�Every week a cask of Wainbrook cider, and I measure every one of them. One jug short.
+
+The lads the farm sends now and then drink half of it, that is only thirst. But when the carter brings it, it is exactly one jug. For eleven years. A thief who can count, $N, that is what bothers me.
+
+I have never said a word to the carter. He carries the cask in himself, and he never takes the first cup, although it is his by custom.  *�:At the Crossroads a full jug stands beside an empty chair. ��?;Am Kreuzweg steht ein voller Krug neben einem leeren Stuhl.�>:At the Crossroads a full jug stands beside an empty chair.�KGÀ la Croisée, une cruche pleine est posée près d’une chaise vide.�b^На перекрёстке у пустого стула стоит полный кувшин.*�I have another question.  �$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Jede Woche ein Fass Apfelwein von Wainbrook, und ich messe jedes nach. Ein Krug fehlt.
+
+Die Burschen, die der Hof ab und zu schickt, trinken es halb leer, das ist bloß Durst. Aber wenn der Fuhrmann es bringt, fehlt genau ein Krug. Seit elf Jahren. Ein Dieb, der zählen kann, $N, das ist es, was mich stört.
+
+Ich habe dem Fuhrmann nie etwas gesagt. Er trägt das Fass selbst herein, und den ersten Becher nimmt er nie, obwohl er ihm nach altem Brauch zusteht.���Every week a cask of Wainbrook cider, and I measure every one of them. One jug short.
+
+The lads the farm sends now and then drink half of it, that is only thirst. But when the carter brings it, it is exactly one jug. For eleven years. A thief who can count, $N, that is what bothers me.
+
+I have never said a word to the carter. He carries the cask in himself, and he never takes the first cup, although it is his by custom.���Chaque semaine un tonneau de cidre des Wainbrook, et je les mesure tous. Il manque une cruche.
+
+Les garçons que la ferme envoie parfois en boivent la moitié, ce n’est que de la soif. Mais quand c’est le charretier, il manque exactement une cruche. Depuis onze ans. Un voleur qui sait compter, $N, voilà ce qui me dérange.
+
+Je n’ai jamais rien dit au charretier. Il rentre le tonneau lui-même, et il ne prend jamais le premier gobelet, alors que l’usage le lui donne.���Каждую неделю бочка сидра Wainbrook, и я меряю каждую. Не хватает кувшина.
+
+Парни, которых иногда присылает ферма, выпивают половину, это просто жажда. Но когда привозит возчик, не хватает ровно одного кувшина. Одиннадцать лет. Вор, который умеет считать, $N, — вот что меня беспокоит.
+
+Возчику я ни разу ничего не сказала. Он сам вносит бочку и никогда не берёт первую кружку, хотя по обычаю она его.
+��Rosalind Tull - Exactly Right�...
+
+Tarrow. Of course. Ewan slept in the room above the stairs whenever the wind was wrong. He never closed the window.
+
+Then the cask is not short, $N. It has been exactly right for eleven years, and I am the one who measured badly.
+
+Do not tell Wat that I know. He would start paying for it.  *�I have another question.  �$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���...
+
+Tarrow. Natürlich. Ewan hat immer im Zimmer über der Treppe geschlafen, wenn der Wind falsch stand. Das Fenster hat er nie zugemacht.
+
+Dann fehlt dem Fass nichts, $N. Es war elf Jahre lang genau richtig, und ich habe falsch gemessen.
+
+Sagt Wat nicht, dass ich es weiß. Er würde anfangen, dafür zu bezahlen.���...
+
+Tarrow. Of course. Ewan slept in the room above the stairs whenever the wind was wrong. He never closed the window.
+
+Then the cask is not short, $N. It has been exactly right for eleven years, and I am the one who measured badly.
+
+Do not tell Wat that I know. He would start paying for it.���...
+
+Tarrow. Bien sûr. Ewan dormait dans la chambre au-dessus de l’escalier quand le vent était mauvais. Il ne fermait jamais la fenêtre.
+
+Alors il ne manque rien au tonneau, $N. Il est juste depuis onze ans, et c’est moi qui mesurais mal.
+
+Ne dites pas à Wat que je le sais. Il se mettrait à payer.���...
+
+Тэрроу. Конечно. Юэн всегда ночевал в комнате над лестницей, когда ветер был не тот. Окно он никогда не закрывал.
+
+Значит, в бочке всего хватает, $N. Одиннадцать лет всё было верно, а плохо мерила я.
+
+Не говорите Уоту, что я знаю. Он начнёт за это платить.
+�� Rosalind Tull - The Chimney Fire�You see the new stones over the hearth? That was Magistra Crest, on her first evening in Haven. The chimney burned, everybody shouted for water, and she looked up from her plate and froze it. All of it. The soup as well.
+
+We had to knock the chimney out in blocks. But it draws better than before.  *�I have another question.  �$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Seht Ihr die neuen Steine über dem Kamin? Das war Magistra Crest, an ihrem ersten Abend in Haven. Der Schornstein brannte, alle riefen nach Wasser, und sie sah von ihrem Teller auf und fror ihn ein. Alles. Die Suppe auch.
+
+Wir mussten den Schornstein in Blöcken herausschlagen. Aber er zieht besser als vorher.���You see the new stones over the hearth? That was Magistra Crest, on her first evening in Haven. The chimney burned, everybody shouted for water, and she looked up from her plate and froze it. All of it. The soup as well.
+
+We had to knock the chimney out in blocks. But it draws better than before.���Vous voyez les pierres neuves au-dessus du foyer ? C’était Magistra Crest, son premier soir à Havre. La cheminée brûlait, tout le monde réclamait de l’eau, elle a levé les yeux de son assiette et elle a tout gelé. Tout. La soupe aussi.
+
+Nous avons dû sortir la cheminée par blocs. Mais elle tire mieux qu’avant.���Видите новые камни над очагом? Это магистра Крест, в её первый вечер в Хейвене. Труба горела, все кричали: воды! — а она подняла глаза от тарелки и всё заморозила. Всё. И суп тоже.
+
+Трубу пришлось выбивать кусками. Зато тянет лучше прежнего.
+��Jory Pell - Greeting�Forty years on the river, $N, and the river won. Now I sit where I can see its fog and it cannot see me.
+
+Mabeth cheats at dice. I tell everybody, so that she does not get a bad name for something people had to find out themselves.  *�What did you carry? ��Was habt Ihr befördert?�What did you carry?�Que transportiez-vous ?�Что вы возили?*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Vierzig Jahre auf dem Fluss, $N, und der Fluss hat gewonnen. Jetzt sitze ich, wo ich seinen Nebel sehe und er mich nicht.
+
+Mabeth schummelt beim Würfeln. Das sage ich jedem, damit sie keinen schlechten Ruf bekommt für etwas, das die Leute erst selbst herausfinden mussten.���Forty years on the river, $N, and the river won. Now I sit where I can see its fog and it cannot see me.
+
+Mabeth cheats at dice. I tell everybody, so that she does not get a bad name for something people had to find out themselves.���Quarante ans sur la rivière, $N, et la rivière a gagné. Maintenant je m’assieds là où je vois sa brume et où elle ne me voit pas.
+
+Mabeth triche aux dés. Je le dis à tout le monde, pour lui éviter une mauvaise réputation que les gens auraient dû découvrir seuls.���Сорок лет на реке, $N, и река победила. Теперь я сижу там, где вижу её туман, а она меня не видит.
+
+Мабет жульничает в кости. Я говорю об этом всем, чтобы ей не портила славу вещь, до которой людям пришлось бы доходить самим.
+��Jory Pell - Cargo�Grain down, stone up. Once a bear. Once a wedding, and the bear was better behaved.
+
+My grandfather still talked about ropes thick as a leg, down by the south wall. I asked him what one ties up with a rope like that in a river you can wade through. He told me to eat my dinner.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Korn hinunter, Stein hinauf. Einmal einen Bären. Einmal eine Hochzeit, und der Bär hat sich besser benommen.
+
+Mein Großvater erzählte noch von Tauen, dick wie ein Bein, unten an der Südmauer. Ich habe ihn gefragt, was man mit so einem Tau festmacht, an einem Fluss, durch den man waten kann. Er sagte, ich solle aufessen.���Grain down, stone up. Once a bear. Once a wedding, and the bear was better behaved.
+
+My grandfather still talked about ropes thick as a leg, down by the south wall. I asked him what one ties up with a rope like that in a river you can wade through. He told me to eat my dinner.���Du grain à la descente, de la pierre à la remontée. Une fois un ours. Une fois une noce, et l’ours se tenait mieux.
+
+Mon grand-père parlait encore de cordages épais comme une jambe, là-bas, près du mur sud. Je lui ai demandé ce qu’on amarre avec ça, sur une rivière qu’on passe à gué. Il m’a dit de finir mon assiette.���Вниз зерно, вверх камень. Один раз медведя. Один раз свадьбу, и медведь вёл себя приличнее.
+
+Мой дед ещё рассказывал о канатах толщиной с ногу, внизу у южной стены. Я спросил, что привязывают таким канатом на реке, которую можно перейти вброд. Он велел мне доедать.
+��Mabeth Crane - Greeting�I do not cheat, $N. I keep the books at the toll. I simply know how often a six is due.
+
+Jory has owed me four coppers since spring. I charge no interest. I only mention it daily.  *�,Does anything unusual come through the toll? ��73Kommt am Zoll manchmal etwas Ungewöhnliches durch?�0,Does anything unusual come through the toll?�:6Voyez-vous passer des choses inhabituelles au péage ?�VRЧерез таможню проходит что-нибудь необычное?*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Ich schummle nicht, $N. Ich führe die Bücher am Zoll. Ich weiß einfach, wann eine Sechs fällig ist.
+
+Jory schuldet mir seit dem Frühjahr vier Kupfer. Zinsen nehme ich nicht. Ich erwähne es nur täglich.���I do not cheat, $N. I keep the books at the toll. I simply know how often a six is due.
+
+Jory has owed me four coppers since spring. I charge no interest. I only mention it daily.���Je ne triche pas, $N. Je tiens les livres au péage. Je sais simplement quand un six est dû.
+
+Jory me doit quatre pièces de cuivre depuis le printemps. Je ne prends pas d’intérêts. J’en parle seulement tous les jours.���Я не жульничаю, $N. Я веду книги на таможне. Я просто знаю, когда пора выпасть шестёрке.
+
+Джори должен мне четыре медяка с самой весны. Процентов я не беру. Только напоминаю каждый день.
+��Mabeth Crane - The Toll�A man once declared a goose as his mother. He had papers for her.
+
+And there is the column for letters with the royal seal. I rule it every month, very neatly. It is the cleanest column in the book. I asked once whether I could leave it out. I was told to keep ruling.  *�I have another question. ��$ Ich habe noch eine andere Frage.�I have another question.�J’ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Ein Mann hat einmal eine Gans als seine Mutter angegeben. Er hatte Papiere für sie.
+
+Und dann gibt es die Spalte für Briefe mit dem königlichen Siegel. Die ziehe ich jeden Monat, sehr ordentlich. Es ist die sauberste Spalte im ganzen Buch. Ich habe einmal gefragt, ob ich sie weglassen darf. Man sagte mir, ich solle weiter Linien ziehen.���A man once declared a goose as his mother. He had papers for her.
+
+And there is the column for letters with the royal seal. I rule it every month, very neatly. It is the cleanest column in the book. I asked once whether I could leave it out. I was told to keep ruling.���Un homme a déclaré une oie comme étant sa mère. Il avait des papiers pour elle.
+
+Et il y a la colonne des lettres au sceau royal. Je la trace tous les mois, très proprement. C’est la colonne la plus propre du livre. J’ai demandé un jour si je pouvais la supprimer. On m’a dit de continuer à tracer.���Один человек как-то записал гуся своей матерью. У него были на неё бумаги.
+
+А ещё есть графа для писем с королевской печатью. Я черчу её каждый месяц, очень аккуратно. Это самая чистая графа во всей книге. Однажды я спросила, нельзя ли её убрать. Мне велели чертить дальше.
